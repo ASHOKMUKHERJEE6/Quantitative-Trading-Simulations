@@ -1,75 +1,42 @@
-﻿# Quantitative Trading Simulations & Optimizations ðŸ“ˆðŸ¤–
+# 📈 AI Quantitative Trading Dashboard & Simulators
 
-An advanced suite of Python-based quantitative finance tools designed to backtest, simulate, and optimize complex trading strategies over multi-year datasets (including 20-year horizons). 
+This repository contains an advanced suite of Python-based quantitative finance tools designed to backtest, simulate, and optimize complex trading strategies. The core highlight is the **AI Quantitative Trading Dashboard** built using Streamlit, which analyzes real-time market data to generate optimized, historically-backtested BUY/SELL signals.
 
-This repository contains robust Monte Carlo simulations, holy-grail option hedge optimizers, and matrix-based risk assessment frameworks designed to evaluate drawdowns, appreciation, and absolute returns for the US and Indian equity markets.
+## 🌟 Key Features
 
-## ðŸš€ Key Features
-- **Sliding Window Simulations**: Evaluates strategies across rolling timeframes to ensure robustness against various market regimes (bull, bear, flat).
-- **Holy Grail Optimizers**: Algorithmic parameter tuners designed to find the optimal strike prices, hedge ratios, and stop-loss levels.
-- **SIP & Swing Optimizers**: Specifically tailored modules for Systematic Investment Plans and Swing Trading models.
-- **Matrix Simulators**: High-performance backtesting grids (us_matrix_sim.py) for massive parallel evaluations.
-- **Extensive Data Integration**: Contains 20-year NIFTY/US historical datasets and live market feeds.
+1. **Interactive Trading Dashboard (`trading_dashboard.py`)**
+   - Built with Streamlit and Plotly for deep visual analysis.
+   - **Specific Stock Analysis**: Input a ticker (e.g., `SUZLON.NS` or `RELIANCE.NS`) to run thousands of algorithmic backtests using dynamically optimized Simple Moving Averages (SMA) and Relative Strength Index (RSI) parameters.
+   - **Deep Market Scanner**: Automatically scans pre-defined market segments (like Penny Stocks, High Volatility Tech, or Nifty 50) to find the absolute best daily setups based on historical win-rates and optimal pricing.
+   - **Trader Veto System**: Prevents trade recommendations if historical win-rates do not meet a strict user-defined threshold, protecting capital.
 
-## ðŸ› ï¸ Usage
+2. **Extensive Market Simulators**
+   - **Monte Carlo Simulator (`monte_carlo_simulator.py`)**: Runs randomized equity appreciation curves to visualize long-term statistical probabilities of risk and reward.
+   - **Matrix Backtesting (`us_matrix_sim.py`)**: High-performance grid search for optimizing parameters across multi-year datasets (like 20-year horizons).
+   - **Options/F&O Simulators (`fno_simulator.py`)**: Backtests complex derivatives hedging and tax impact on cashflows.
+   - **SIP & Swing Optimizers (`sip_optimizer.py`, `swing_optimizer.py`)**: Tailored modules for Systematic Investment Plans and short-to-medium term swing trading.
+
+3. **Holy Grail Hedging Optimizers**
+   - Algorithmic parameter tuners designed to find optimal strike prices, hedge ratios, and stop-loss levels (`holy_grail_optimizer.py`, `band_hedge_optimizer.py`).
+
+## 🛠️ Installation & Setup
+
 1. **Clone the repository:**
-   \\\ash
+   ```bash
    git clone https://github.com/ASHOKMUKHERJEE6/Quantitative-Trading-Simulations.git
    cd Quantitative-Trading-Simulations
-   \\\
+   ```
+
 2. **Install dependencies:**
-   Ensure you have Pandas, NumPy, Matplotlib, and other scientific computing libraries installed.
-   \\\ash
-   pip install pandas numpy matplotlib scipy
-   \\\
-3. **Run a Simulation:**
-   \\\ash
-   python us_crore_sim.py
-   # Or run an optimizer
-   python us_holy_grail_optimizer.py
-   \\\
-"@
+   The project relies on standard data science and web libraries.
+   ```bash
+   pip install streamlit yfinance pandas numpy plotly scipy matplotlib
+   ```
 
- = @"
-# ðŸ”¬ GENESIS: Deep Research Agent
+3. **Run the Dashboard:**
+   ```bash
+   streamlit run trading_dashboard.py
+   ```
 
-A powerful, autonomous Python-based multi-agent orchestration system that utilizes **DeepSeek V4 Pro** (via NVIDIA NIM API) to perform comprehensive academic/scientific research, complex reasoning, and structured problem-solving.
-
-## ðŸŒŸ Features
-- **Multi-Source Academic Search**: Automatically queries arXiv, Semantic Scholar, DuckDuckGo, IEEE Xplore, and Wikipedia.
-- **6 Specialized Sub-Agents**:
-  - **Planner**: Breaks complex questions into actionable sub-tasks.
-  - **Searcher**: Dispatches highly-optimized queries across databases.
-  - **Analyzer**: Extracts key findings and identifies knowledge gaps.
-  - **Deep Thinker**: Executes extended Chain-of-Thought (CoT) reasoning.
-  - **Verifier**: Cross-checks claims and hallucinatory patterns.
-  - **Synthesizer**: Produces publication-quality Markdown reports.
-- **Claim Verification & Confidence Rating**: Rigorously cross-checks findings against primary sources.
-- **Rich CLI UI**: Beautiful terminal interface with color-coded outputs and live progress panels.
-
-## ðŸš€ Quick Start
-1. **Clone the repository:**
-   \\\ash
-   git clone https://github.com/ASHOKMUKHERJEE6/GENESIS-Deep-Research-Agent.git
-   cd GENESIS-Deep-Research-Agent
-   \\\
-2. **Setup environment & dependencies:**
-   \\\ash
-   python -m venv .venv
-   source .venv/bin/activate
-   pip install -r requirements.txt
-   \\\
-3. **Configuration:**
-   Add your NVIDIA NIM API key to the .env file.
-   \\\
-   NVIDIA_API_KEY=your_key_here
-   IEEE_API_KEY=your_key_here
-   \\\
-4. **Run the Agent:**
-   \\\ash
-   python -m research_agent "What are the latest approaches to the P vs NP problem?"
-   # Deep reasoning mode
-   python -m research_agent --deep "Prove or disprove: P = NP"
-   \\\
-
-*Built with DeepSeek V4 Pro on NVIDIA NIM â€¢ All free APIs â€¢ No paid services required*
+## ⚠️ Disclaimer
+This software is intended for educational and research purposes only. The "AI Quantitative Trading Dashboard" and associated simulators do not constitute professional financial advice. Always consult a certified financial advisor before risking real capital in the stock market.
