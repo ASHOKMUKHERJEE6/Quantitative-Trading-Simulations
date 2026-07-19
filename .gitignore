@@ -1,0 +1,12 @@
+﻿.venv/
+venv/
+venv_openfhe/
+.venv2/
+node_modules/
+__pycache__/
+.pytest_cache/
+*.zip
+*.pt
+*.pth
+*.whl
+.env

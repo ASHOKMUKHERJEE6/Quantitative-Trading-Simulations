@@ -1,0 +1,1114 @@
+Date,Description,Cashflow Type,Amount,Final Capital
+2021-01-04,Trade Entry Brokerage,Brokerage,-40.0,1499960.0
+2021-01-04,Trade Entry Exchange Charges,Exchange Charges,-114.0,1499846.0
+2021-01-04,Trade Entry Taxes (STT/GST/Stamp/SEBI),Tax,-468.72,1499377.28
+2021-01-06,Trade Exit: Momentum Loss Exit,Trading Profit,19020.95,1518398.23
+2021-01-06,Trade Exit Brokerage,Brokerage,-40.0,1518358.23
+2021-01-06,Trade Exit Exchange Charges,Exchange Charges,-115.4,1518242.84
+2021-01-06,Trade Exit Taxes (STT/GST/Stamp/SEBI),Tax,-474.38,1517768.45
+2021-01-08,Trade Entry Brokerage,Brokerage,-40.0,1517728.45
+2021-01-08,Trade Entry Exchange Charges,Exchange Charges,-115.35,1517613.1
+2021-01-08,Trade Entry Taxes (STT/GST/Stamp/SEBI),Tax,-474.19,1517138.92
+2021-01-12,Trade Exit: Take Profit Hit,Trading Profit,90640.36,1607779.28
+2021-01-12,Trade Exit Brokerage,Brokerage,-40.0,1607739.28
+2021-01-12,Trade Exit Exchange Charges,Exchange Charges,-122.19,1607617.09
+2021-01-12,Trade Exit Taxes (STT/GST/Stamp/SEBI),Tax,-501.88,1607115.21
+2021-01-19,Trade Entry Brokerage,Brokerage,-40.0,1607075.21
+2021-01-19,Trade Entry Exchange Charges,Exchange Charges,-122.14,1606953.06
+2021-01-19,Trade Entry Taxes (STT/GST/Stamp/SEBI),Tax,-501.68,1606451.39
+2021-01-20,Trade Exit: Take Profit Hit,Trading Profit,81671.8,1688123.19
+2021-01-20,Trade Exit Brokerage,Brokerage,-40.0,1688083.19
+2021-01-20,Trade Exit Exchange Charges,Exchange Charges,-128.3,1687954.89
+2021-01-20,Trade Exit Taxes (STT/GST/Stamp/SEBI),Tax,-526.6,1687428.29
+2021-02-01,Trade Entry Brokerage,Brokerage,-40.0,1687388.29
+2021-02-01,Trade Entry Exchange Charges,Exchange Charges,-128.24,1687260.04
+2021-02-01,Trade Entry Taxes (STT/GST/Stamp/SEBI),Tax,-526.39,1686733.65
+2021-02-02,Trade Exit: Take Profit Hit,Trading Profit,260118.71,1946852.37
+2021-02-02,Trade Exit Brokerage,Brokerage,-40.0,1946812.37
+2021-02-02,Trade Exit Exchange Charges,Exchange Charges,-147.96,1946664.4
+2021-02-02,Trade Exit Taxes (STT/GST/Stamp/SEBI),Tax,-606.21,1946058.2
+2021-02-03,Trade Entry Brokerage,Brokerage,-40.0,1946018.2
+2021-02-03,Trade Entry Exchange Charges,Exchange Charges,-147.9,1945870.3
+2021-02-03,Trade Entry Taxes (STT/GST/Stamp/SEBI),Tax,-605.96,1945264.33
+2021-02-08,Trade Exit: Take Profit Hit,Trading Profit,122480.19,2067744.53
+2021-02-08,Trade Exit Brokerage,Brokerage,-40.0,2067704.53
+2021-02-08,Trade Exit Exchange Charges,Exchange Charges,-157.15,2067547.38
+2021-02-08,Trade Exit Taxes (STT/GST/Stamp/SEBI),Tax,-643.4,2066903.98
+2021-02-15,Trade Entry Brokerage,Brokerage,-40.0,2066863.98
+2021-02-15,Trade Entry Exchange Charges,Exchange Charges,-157.08,2066706.89
+2021-02-15,Trade Entry Taxes (STT/GST/Stamp/SEBI),Tax,-643.15,2066063.75
+2021-02-16,Trade Exit: Momentum Loss Exit,Trading Profit,44836.09,2110899.84
+2021-02-16,Trade Exit Brokerage,Brokerage,-40.0,2110859.84
+2021-02-16,Trade Exit Exchange Charges,Exchange Charges,-160.43,2110699.41
+2021-02-16,Trade Exit Taxes (STT/GST/Stamp/SEBI),Tax,-656.68,2110042.73
+2021-02-24,Trade Entry Brokerage,Brokerage,-40.0,2110002.73
+2021-02-24,Trade Entry Exchange Charges,Exchange Charges,-160.36,2109842.36
+2021-02-24,Trade Entry Taxes (STT/GST/Stamp/SEBI),Tax,-656.42,2109185.95
+2021-02-25,Trade Exit: Take Profit Hit,Trading Profit,109642.77,2218828.72
+2021-02-25,Trade Exit Brokerage,Brokerage,-40.0,2218788.72
+2021-02-25,Trade Exit Exchange Charges,Exchange Charges,-168.63,2218620.09
+2021-02-25,Trade Exit Taxes (STT/GST/Stamp/SEBI),Tax,-689.89,2217930.2
+2021-03-01,Trade Entry Brokerage,Brokerage,-40.0,2217890.2
+2021-03-01,Trade Entry Exchange Charges,Exchange Charges,-168.56,2217721.64
+2021-03-01,Trade Entry Taxes (STT/GST/Stamp/SEBI),Tax,-689.61,2217032.02
+2021-03-03,Trade Exit: Take Profit Hit,Trading Profit,214840.35,2431872.37
+2021-03-03,Trade Exit Brokerage,Brokerage,-40.0,2431832.37
+2021-03-03,Trade Exit Exchange Charges,Exchange Charges,-184.82,2431647.55
+2021-03-03,Trade Exit Taxes (STT/GST/Stamp/SEBI),Tax,-755.44,2430892.11
+2021-03-09,Trade Entry Brokerage,Brokerage,-40.0,2430852.11
+2021-03-09,Trade Entry Exchange Charges,Exchange Charges,-184.75,2430667.37
+2021-03-09,Trade Entry Taxes (STT/GST/Stamp/SEBI),Tax,-755.14,2429912.23
+2021-03-12,Trade Exit: Momentum Loss Exit,Trading Profit,33325.53,2463237.76
+2021-03-12,Trade Exit Brokerage,Brokerage,-40.0,2463197.76
+2021-03-12,Trade Exit Exchange Charges,Exchange Charges,-187.21,2463010.56
+2021-03-12,Trade Exit Taxes (STT/GST/Stamp/SEBI),Tax,-765.09,2462245.47
+2021-03-19,Trade Entry Brokerage,Brokerage,-40.0,2462205.47
+2021-03-19,Trade Entry Exchange Charges,Exchange Charges,-187.13,2462018.34
+2021-03-19,Trade Entry Taxes (STT/GST/Stamp/SEBI),Tax,-764.78,2461253.55
+2021-03-22,Trade Exit: Momentum Loss Exit,Trading Profit,55374.66,2516628.22
+2021-03-22,Trade Exit Brokerage,Brokerage,-40.0,2516588.22
+2021-03-22,Trade Exit Exchange Charges,Exchange Charges,-191.26,2516396.95
+2021-03-22,Trade Exit Taxes (STT/GST/Stamp/SEBI),Tax,-781.52,2515615.44
+2021-03-23,Trade Entry Brokerage,Brokerage,-40.0,2515575.44
+2021-03-23,Trade Entry Exchange Charges,Exchange Charges,-191.19,2515384.25
+2021-03-23,Trade Entry Taxes (STT/GST/Stamp/SEBI),Tax,-781.2,2514603.05
+2021-04-09,Trade Exit: Momentum Loss Exit,Momentum Loss Exit,-22894.57,2491708.48
+2021-04-09,Trade Exit Brokerage,Brokerage,-40.0,2491668.48
+2021-04-09,Trade Exit Exchange Charges,Exchange Charges,-189.37,2491479.11
+2021-04-09,Trade Exit Taxes (STT/GST/Stamp/SEBI),Tax,-773.85,2490705.26
+2021-04-13,Trade Entry Brokerage,Brokerage,-40.0,2490665.26
+2021-04-13,Trade Entry Exchange Charges,Exchange Charges,-189.29,2490475.96
+2021-04-13,Trade Entry Taxes (STT/GST/Stamp/SEBI),Tax,-773.54,2489702.42
+2021-04-20,Trade Exit: Momentum Loss Exit,Momentum Loss Exit,-19862.21,2469840.21
+2021-04-20,Trade Exit Brokerage,Brokerage,-40.0,2469800.21
+2021-04-20,Trade Exit Exchange Charges,Exchange Charges,-187.71,2469612.51
+2021-04-20,Trade Exit Taxes (STT/GST/Stamp/SEBI),Tax,-767.12,2468845.38
+2021-04-22,Trade Entry Brokerage,Brokerage,-40.0,2468805.38
+2021-04-22,Trade Entry Exchange Charges,Exchange Charges,-187.63,2468617.75
+2021-04-22,Trade Entry Taxes (STT/GST/Stamp/SEBI),Tax,-766.81,2467850.94
+2021-04-23,Trade Exit: Momentum Loss Exit,Trading Profit,17699.3,2485550.24
+2021-04-23,Trade Exit Brokerage,Brokerage,-40.0,2485510.24
+2021-04-23,Trade Exit Exchange Charges,Exchange Charges,-188.9,2485321.34
+2021-04-23,Trade Exit Taxes (STT/GST/Stamp/SEBI),Tax,-771.95,2484549.38
+2021-04-26,Trade Entry Brokerage,Brokerage,-40.0,2484509.38
+2021-04-26,Trade Entry Exchange Charges,Exchange Charges,-188.83,2484320.56
+2021-04-26,Trade Entry Taxes (STT/GST/Stamp/SEBI),Tax,-771.65,2483548.91
+2021-04-28,Trade Exit: Take Profit Hit,Trading Profit,194896.36,2678445.27
+2021-04-28,Trade Exit Brokerage,Brokerage,-40.0,2678405.27
+2021-04-28,Trade Exit Exchange Charges,Exchange Charges,-203.56,2678201.71
+2021-04-28,Trade Exit Taxes (STT/GST/Stamp/SEBI),Tax,-831.3,2677370.41
+2021-05-05,Trade Entry Brokerage,Brokerage,-40.0,2677330.41
+2021-05-05,Trade Entry Exchange Charges,Exchange Charges,-203.48,2677126.93
+2021-05-05,Trade Entry Taxes (STT/GST/Stamp/SEBI),Tax,-830.97,2676295.95
+2021-05-10,Trade Exit: Take Profit Hit,Trading Profit,139676.84,2815972.8
+2021-05-10,Trade Exit Brokerage,Brokerage,-40.0,2815932.8
+2021-05-10,Trade Exit Exchange Charges,Exchange Charges,-214.01,2815718.78
+2021-05-10,Trade Exit Taxes (STT/GST/Stamp/SEBI),Tax,-873.62,2814845.16
+2021-05-17,Trade Entry Brokerage,Brokerage,-40.0,2814805.16
+2021-05-17,Trade Entry Exchange Charges,Exchange Charges,-213.93,2814591.23
+2021-05-17,Trade Entry Taxes (STT/GST/Stamp/SEBI),Tax,-873.27,2813717.96
+2021-05-18,Trade Exit: Take Profit Hit,Trading Profit,169894.76,2983612.72
+2021-05-18,Trade Exit Brokerage,Brokerage,-40.0,2983572.72
+2021-05-18,Trade Exit Exchange Charges,Exchange Charges,-226.75,2983345.97
+2021-05-18,Trade Exit Taxes (STT/GST/Stamp/SEBI),Tax,-925.2,2982420.77
+2021-05-21,Trade Entry Brokerage,Brokerage,-40.0,2982380.77
+2021-05-21,Trade Entry Exchange Charges,Exchange Charges,-226.66,2982154.1
+2021-05-21,Trade Entry Taxes (STT/GST/Stamp/SEBI),Tax,-924.83,2981229.27
+2021-05-25,Trade Exit: Momentum Loss Exit,Trading Profit,129259.72,3110488.99
+2021-05-25,Trade Exit Brokerage,Brokerage,-40.0,3110448.99
+2021-05-25,Trade Exit Exchange Charges,Exchange Charges,-236.4,3110212.6
+2021-05-25,Trade Exit Taxes (STT/GST/Stamp/SEBI),Tax,-964.24,3109248.36
+2021-05-26,Trade Entry Brokerage,Brokerage,-40.0,3109208.36
+2021-05-26,Trade Entry Exchange Charges,Exchange Charges,-236.3,3108972.06
+2021-05-26,Trade Entry Taxes (STT/GST/Stamp/SEBI),Tax,-963.85,3108008.21
+2021-05-31,Trade Exit: Take Profit Hit,Trading Profit,160987.53,3268995.73
+2021-05-31,Trade Exit Brokerage,Brokerage,-40.0,3268955.73
+2021-05-31,Trade Exit Exchange Charges,Exchange Charges,-248.44,3268707.29
+2021-05-31,Trade Exit Taxes (STT/GST/Stamp/SEBI),Tax,-1013.0,3267694.29
+2021-06-03,Trade Entry Brokerage,Brokerage,-40.0,3267654.29
+2021-06-03,Trade Entry Exchange Charges,Exchange Charges,-248.34,3267405.94
+2021-06-03,Trade Entry Taxes (STT/GST/Stamp/SEBI),Tax,-1012.6,3266393.34
+2021-06-04,Trade Exit: Momentum Loss Exit,Trading Profit,31448.38,3297841.71
+2021-06-04,Trade Exit Brokerage,Brokerage,-40.0,3297801.71
+2021-06-04,Trade Exit Exchange Charges,Exchange Charges,-250.64,3297551.08
+2021-06-04,Trade Exit Taxes (STT/GST/Stamp/SEBI),Tax,-1021.88,3296529.2
+2021-06-10,Trade Entry Brokerage,Brokerage,-40.0,3296489.2
+2021-06-10,Trade Entry Exchange Charges,Exchange Charges,-250.54,3296238.66
+2021-06-10,Trade Entry Taxes (STT/GST/Stamp/SEBI),Tax,-1021.48,3295217.19
+2021-06-16,Trade Exit: Momentum Loss Exit,Trading Profit,71128.41,3366345.59
+2021-06-16,Trade Exit Brokerage,Brokerage,-40.0,3366305.59
+2021-06-16,Trade Exit Exchange Charges,Exchange Charges,-255.84,3366049.75
+2021-06-16,Trade Exit Taxes (STT/GST/Stamp/SEBI),Tax,-1042.96,3365006.79
+2021-06-24,Trade Entry Brokerage,Brokerage,-40.0,3364966.79
+2021-06-24,Trade Entry Exchange Charges,Exchange Charges,-255.74,3364711.05
+2021-06-24,Trade Entry Taxes (STT/GST/Stamp/SEBI),Tax,-1042.55,3363668.51
+2021-06-28,Trade Exit: Momentum Loss Exit,Trading Profit,55171.82,3418840.33
+2021-06-28,Trade Exit Brokerage,Brokerage,-40.0,3418800.33
+2021-06-28,Trade Exit Exchange Charges,Exchange Charges,-259.83,3418540.49
+2021-06-28,Trade Exit Taxes (STT/GST/Stamp/SEBI),Tax,-1059.11,3417481.39
+2021-07-05,Trade Entry Brokerage,Brokerage,-40.0,3417441.39
+2021-07-05,Trade Entry Exchange Charges,Exchange Charges,-259.73,3417181.66
+2021-07-05,Trade Entry Taxes (STT/GST/Stamp/SEBI),Tax,-1058.69,3416122.97
+2021-07-06,Trade Exit: Momentum Loss Exit,Trading Profit,48993.97,3465116.94
+2021-07-06,Trade Exit Brokerage,Brokerage,-40.0,3465076.94
+2021-07-06,Trade Exit Exchange Charges,Exchange Charges,-263.35,3464813.59
+2021-07-06,Trade Exit Taxes (STT/GST/Stamp/SEBI),Tax,-1073.35,3463740.25
+2021-07-13,Trade Entry Brokerage,Brokerage,-40.0,3463700.25
+2021-07-13,Trade Entry Exchange Charges,Exchange Charges,-263.24,3463437.0
+2021-07-13,Trade Entry Taxes (STT/GST/Stamp/SEBI),Tax,-1072.92,3462364.08
+2021-07-16,Trade Exit: Momentum Loss Exit,Trading Profit,101897.65,3564261.73
+2021-07-16,Trade Exit Brokerage,Brokerage,-40.0,3564221.73
+2021-07-16,Trade Exit Exchange Charges,Exchange Charges,-270.88,3563950.85
+2021-07-16,Trade Exit Taxes (STT/GST/Stamp/SEBI),Tax,-1103.85,3562847.0
+2021-07-22,Trade Entry Brokerage,Brokerage,-40.0,3562807.0
+2021-07-22,Trade Entry Exchange Charges,Exchange Charges,-270.78,3562536.22
+2021-07-22,Trade Entry Taxes (STT/GST/Stamp/SEBI),Tax,-1103.42,3561432.8
+2021-07-26,Trade Exit: Momentum Loss Exit,Trading Profit,89190.2,3650623.01
+2021-07-26,Trade Exit Brokerage,Brokerage,-40.0,3650583.01
+2021-07-26,Trade Exit Exchange Charges,Exchange Charges,-277.45,3650305.56
+2021-07-26,Trade Exit Taxes (STT/GST/Stamp/SEBI),Tax,-1130.42,3649175.13
+2021-08-02,Trade Entry Brokerage,Brokerage,-40.0,3649135.13
+2021-08-02,Trade Entry Exchange Charges,Exchange Charges,-277.34,3648857.8
+2021-08-02,Trade Entry Taxes (STT/GST/Stamp/SEBI),Tax,-1129.98,3647727.82
+2021-08-04,Trade Exit: Take Profit Hit,Trading Profit,249938.88,3897666.7
+2021-08-04,Trade Exit Brokerage,Brokerage,-40.0,3897626.7
+2021-08-04,Trade Exit Exchange Charges,Exchange Charges,-296.22,3897330.48
+2021-08-04,Trade Exit Taxes (STT/GST/Stamp/SEBI),Tax,-1206.43,3896124.05
+2021-08-12,Trade Entry Brokerage,Brokerage,-40.0,3896084.05
+2021-08-12,Trade Entry Exchange Charges,Exchange Charges,-296.11,3895787.94
+2021-08-12,Trade Entry Taxes (STT/GST/Stamp/SEBI),Tax,-1205.96,3894581.98
+2021-08-18,Trade Exit: Momentum Loss Exit,Trading Profit,158521.09,4053103.07
+2021-08-18,Trade Exit Brokerage,Brokerage,-40.0,4053063.07
+2021-08-18,Trade Exit Exchange Charges,Exchange Charges,-308.04,4052755.04
+2021-08-18,Trade Exit Taxes (STT/GST/Stamp/SEBI),Tax,-1254.26,4051500.78
+2021-08-24,Trade Entry Brokerage,Brokerage,-40.0,4051460.78
+2021-08-24,Trade Entry Exchange Charges,Exchange Charges,-307.91,4051152.86
+2021-08-24,Trade Entry Taxes (STT/GST/Stamp/SEBI),Tax,-1253.77,4049899.1
+2021-08-25,Trade Exit: Momentum Loss Exit,Trading Profit,56614.75,4106513.84
+2021-08-25,Trade Exit Brokerage,Brokerage,-40.0,4106473.84
+2021-08-25,Trade Exit Exchange Charges,Exchange Charges,-312.1,4106161.75
+2021-08-25,Trade Exit Taxes (STT/GST/Stamp/SEBI),Tax,-1270.69,4104891.06
+2021-08-30,Trade Entry Brokerage,Brokerage,-40.0,4104851.06
+2021-08-30,Trade Entry Exchange Charges,Exchange Charges,-311.97,4104539.08
+2021-08-30,Trade Entry Taxes (STT/GST/Stamp/SEBI),Tax,-1270.19,4103268.89
+2021-08-31,Trade Exit: Take Profit Hit,Trading Profit,210056.66,4313325.55
+2021-08-31,Trade Exit Brokerage,Brokerage,-40.0,4313285.55
+2021-08-31,Trade Exit Exchange Charges,Exchange Charges,-327.81,4312957.74
+2021-08-31,Trade Exit Taxes (STT/GST/Stamp/SEBI),Tax,-1334.32,4311623.41
+2021-09-02,Trade Entry Brokerage,Brokerage,-40.0,4311583.41
+2021-09-02,Trade Entry Exchange Charges,Exchange Charges,-327.68,4311255.73
+2021-09-02,Trade Entry Taxes (STT/GST/Stamp/SEBI),Tax,-1333.8,4309921.93
+2021-09-07,Trade Exit: Momentum Loss Exit,Trading Profit,142175.41,4452097.34
+2021-09-07,Trade Exit Brokerage,Brokerage,-40.0,4452057.34
+2021-09-07,Trade Exit Exchange Charges,Exchange Charges,-338.36,4451718.98
+2021-09-07,Trade Exit Taxes (STT/GST/Stamp/SEBI),Tax,-1377.02,4450341.96
+2021-09-15,Trade Entry Brokerage,Brokerage,-40.0,4450301.96
+2021-09-15,Trade Entry Exchange Charges,Exchange Charges,-338.23,4449963.74
+2021-09-15,Trade Entry Taxes (STT/GST/Stamp/SEBI),Tax,-1376.48,4448587.26
+2021-09-17,Trade Exit: Momentum Loss Exit,Trading Profit,117659.57,4566246.83
+2021-09-17,Trade Exit Brokerage,Brokerage,-40.0,4566206.83
+2021-09-17,Trade Exit Exchange Charges,Exchange Charges,-347.03,4565859.79
+2021-09-17,Trade Exit Taxes (STT/GST/Stamp/SEBI),Tax,-1412.14,4564447.65
+2021-09-21,Trade Entry Brokerage,Brokerage,-40.0,4564407.65
+2021-09-21,Trade Entry Exchange Charges,Exchange Charges,-346.9,4564060.75
+2021-09-21,Trade Entry Taxes (STT/GST/Stamp/SEBI),Tax,-1411.59,4562649.16
+2021-09-22,Trade Exit: Momentum Loss Exit,Trading Profit,67977.48,4630626.65
+2021-09-22,Trade Exit Brokerage,Brokerage,-40.0,4630586.65
+2021-09-22,Trade Exit Exchange Charges,Exchange Charges,-351.93,4630234.72
+2021-09-22,Trade Exit Taxes (STT/GST/Stamp/SEBI),Tax,-1431.95,4628802.77
+2021-09-23,Trade Entry Brokerage,Brokerage,-40.0,4628762.77
+2021-09-23,Trade Entry Exchange Charges,Exchange Charges,-351.79,4628410.98
+2021-09-23,Trade Entry Taxes (STT/GST/Stamp/SEBI),Tax,-1431.39,4626979.59
+2021-09-28,Trade Exit: Momentum Loss Exit,Trading Profit,115508.42,4742488.01
+2021-09-28,Trade Exit Brokerage,Brokerage,-40.0,4742448.01
+2021-09-28,Trade Exit Exchange Charges,Exchange Charges,-360.43,4742087.58
+2021-09-28,Trade Exit Taxes (STT/GST/Stamp/SEBI),Tax,-1466.37,4740621.21
+2021-10-04,Trade Entry Brokerage,Brokerage,-40.0,4740581.21
+2021-10-04,Trade Entry Exchange Charges,Exchange Charges,-360.29,4740220.92
+2021-10-04,Trade Entry Taxes (STT/GST/Stamp/SEBI),Tax,-1465.79,4738755.13
+2021-10-12,Trade Exit: Take Profit Hit,Trading Profit,246407.94,4985163.07
+2021-10-12,Trade Exit Brokerage,Brokerage,-40.0,4985123.07
+2021-10-12,Trade Exit Exchange Charges,Exchange Charges,-378.87,4984744.19
+2021-10-12,Trade Exit Taxes (STT/GST/Stamp/SEBI),Tax,-1541.03,4983203.16
+2021-10-13,Trade Entry Brokerage,Brokerage,-40.0,4983163.16
+2021-10-13,Trade Entry Exchange Charges,Exchange Charges,-378.72,4982784.44
+2021-10-13,Trade Entry Taxes (STT/GST/Stamp/SEBI),Tax,-1540.43,4981244.0
+2021-10-19,Trade Exit: Momentum Loss Exit,Trading Profit,238385.05,5219629.06
+2021-10-19,Trade Exit Brokerage,Brokerage,-40.0,5219589.06
+2021-10-19,Trade Exit Exchange Charges,Exchange Charges,-396.69,5219192.36
+2021-10-19,Trade Exit Taxes (STT/GST/Stamp/SEBI),Tax,-1613.18,5217579.19
+2021-10-26,Trade Entry Brokerage,Brokerage,-40.0,5217539.19
+2021-10-26,Trade Entry Exchange Charges,Exchange Charges,-396.54,5217142.65
+2021-10-26,Trade Entry Taxes (STT/GST/Stamp/SEBI),Tax,-1612.54,5215530.11
+2021-10-27,Trade Exit: Momentum Loss Exit,Trading Profit,29938.74,5245468.85
+2021-10-27,Trade Exit Brokerage,Brokerage,-40.0,5245428.85
+2021-10-27,Trade Exit Exchange Charges,Exchange Charges,-398.66,5245030.19
+2021-10-27,Trade Exit Taxes (STT/GST/Stamp/SEBI),Tax,-1621.13,5243409.07
+2021-11-01,Trade Entry Brokerage,Brokerage,-40.0,5243369.07
+2021-11-01,Trade Entry Exchange Charges,Exchange Charges,-398.5,5242970.57
+2021-11-01,Trade Entry Taxes (STT/GST/Stamp/SEBI),Tax,-1620.49,5241350.08
+2021-11-02,Trade Exit: Momentum Loss Exit,Trading Profit,127371.35,5368721.42
+2021-11-02,Trade Exit Brokerage,Brokerage,-40.0,5368681.42
+2021-11-02,Trade Exit Exchange Charges,Exchange Charges,-408.02,5368273.4
+2021-11-02,Trade Exit Taxes (STT/GST/Stamp/SEBI),Tax,-1659.05,5366614.35
+2021-11-08,Trade Entry Brokerage,Brokerage,-40.0,5366574.35
+2021-11-08,Trade Entry Exchange Charges,Exchange Charges,-407.86,5366166.49
+2021-11-08,Trade Entry Taxes (STT/GST/Stamp/SEBI),Tax,-1658.4,5364508.09
+2021-11-09,Trade Exit: Momentum Loss Exit,Trading Profit,65184.46,5429692.55
+2021-11-09,Trade Exit Brokerage,Brokerage,-40.0,5429652.55
+2021-11-09,Trade Exit Exchange Charges,Exchange Charges,-412.66,5429239.9
+2021-11-09,Trade Exit Taxes (STT/GST/Stamp/SEBI),Tax,-1677.81,5427562.09
+2021-11-12,Trade Entry Brokerage,Brokerage,-40.0,5427522.09
+2021-11-12,Trade Entry Exchange Charges,Exchange Charges,-412.49,5427109.6
+2021-11-12,Trade Entry Taxes (STT/GST/Stamp/SEBI),Tax,-1677.15,5425432.44
+2021-11-16,Trade Exit: Momentum Loss Exit,Trading Profit,72049.16,5497481.6
+2021-11-16,Trade Exit Brokerage,Brokerage,-40.0,5497441.6
+2021-11-16,Trade Exit Exchange Charges,Exchange Charges,-417.81,5497023.79
+2021-11-16,Trade Exit Taxes (STT/GST/Stamp/SEBI),Tax,-1698.67,5495325.13
+2021-11-25,Trade Entry Brokerage,Brokerage,-40.0,5495285.13
+2021-11-25,Trade Entry Exchange Charges,Exchange Charges,-417.64,5494867.48
+2021-11-25,Trade Entry Taxes (STT/GST/Stamp/SEBI),Tax,-1698.0,5493169.48
+2021-11-30,Trade Exit: Momentum Loss Exit,Momentum Loss Exit,-242684.76,5250484.72
+2021-11-30,Trade Exit Brokerage,Brokerage,-40.0,5250444.72
+2021-11-30,Trade Exit Exchange Charges,Exchange Charges,-399.04,5250045.68
+2021-11-30,Trade Exit Taxes (STT/GST/Stamp/SEBI),Tax,-1622.67,5248423.01
+2021-12-01,Trade Entry Brokerage,Brokerage,-40.0,5248383.01
+2021-12-01,Trade Entry Exchange Charges,Exchange Charges,-398.88,5247984.13
+2021-12-01,Trade Entry Taxes (STT/GST/Stamp/SEBI),Tax,-1622.03,5246362.1
+2021-12-08,Trade Exit: Take Profit Hit,Trading Profit,288337.87,5534699.97
+2021-12-08,Trade Exit Brokerage,Brokerage,-40.0,5534659.97
+2021-12-08,Trade Exit Exchange Charges,Exchange Charges,-420.64,5534239.33
+2021-12-08,Trade Exit Taxes (STT/GST/Stamp/SEBI),Tax,-1710.12,5532529.21
+2021-12-21,Trade Entry Brokerage,Brokerage,-40.0,5532489.21
+2021-12-21,Trade Entry Exchange Charges,Exchange Charges,-420.47,5532068.74
+2021-12-21,Trade Entry Taxes (STT/GST/Stamp/SEBI),Tax,-1709.45,5530359.29
+2021-12-23,Trade Exit: Take Profit Hit,Trading Profit,298448.43,5828807.72
+2021-12-23,Trade Exit Brokerage,Brokerage,-40.0,5828767.72
+2021-12-23,Trade Exit Exchange Charges,Exchange Charges,-442.99,5828324.73
+2021-12-23,Trade Exit Taxes (STT/GST/Stamp/SEBI),Tax,-1800.61,5826524.12
+2021-12-27,Trade Entry Brokerage,Brokerage,-40.0,5826484.12
+2021-12-27,Trade Entry Exchange Charges,Exchange Charges,-442.82,5826041.31
+2021-12-27,Trade Entry Taxes (STT/GST/Stamp/SEBI),Tax,-1799.9,5824241.4
+2021-12-29,Trade Exit: Momentum Loss Exit,Trading Profit,139358.61,5963600.01
+2021-12-29,Trade Exit Brokerage,Brokerage,-40.0,5963560.01
+2021-12-29,Trade Exit Exchange Charges,Exchange Charges,-453.23,5963106.78
+2021-12-29,Trade Exit Taxes (STT/GST/Stamp/SEBI),Tax,-1842.08,5961264.7
+2021-12-31,Trade Entry Brokerage,Brokerage,-40.0,5961224.7
+2021-12-31,Trade Entry Exchange Charges,Exchange Charges,-453.06,5960771.64
+2021-12-31,Trade Entry Taxes (STT/GST/Stamp/SEBI),Tax,-1841.36,5958930.28
+2022-01-04,Trade Exit: Take Profit Hit,Trading Profit,429929.39,6388859.67
+2022-01-04,Trade Exit Brokerage,Brokerage,-40.0,6388819.67
+2022-01-04,Trade Exit Exchange Charges,Exchange Charges,-485.55,6388334.12
+2022-01-04,Trade Exit Taxes (STT/GST/Stamp/SEBI),Tax,-1972.92,6386361.19
+2022-01-05,Trade Entry Brokerage,Brokerage,-40.0,6386321.19
+2022-01-05,Trade Entry Exchange Charges,Exchange Charges,-485.36,6385835.83
+2022-01-05,Trade Entry Taxes (STT/GST/Stamp/SEBI),Tax,-1972.16,6383863.67
+2022-01-14,Trade Exit: Momentum Loss Exit,Trading Profit,292545.66,6676409.33
+2022-01-14,Trade Exit Brokerage,Brokerage,-40.0,6676369.33
+2022-01-14,Trade Exit Exchange Charges,Exchange Charges,-507.41,6675861.93
+2022-01-14,Trade Exit Taxes (STT/GST/Stamp/SEBI),Tax,-2061.4,6673800.53
+2022-01-25,Trade Entry Brokerage,Brokerage,-40.0,6673760.53
+2022-01-25,Trade Entry Exchange Charges,Exchange Charges,-507.21,6673253.32
+2022-01-25,Trade Entry Taxes (STT/GST/Stamp/SEBI),Tax,-2060.59,6671192.73
+2022-01-28,Trade Exit: Momentum Loss Exit,Momentum Loss Exit,-68385.07,6602807.66
+2022-01-28,Trade Exit Brokerage,Brokerage,-40.0,6602767.66
+2022-01-28,Trade Exit Exchange Charges,Exchange Charges,-501.81,6602265.84
+2022-01-28,Trade Exit Taxes (STT/GST/Stamp/SEBI),Tax,-2038.75,6600227.09
+2022-01-31,Trade Entry Brokerage,Brokerage,-40.0,6600187.09
+2022-01-31,Trade Entry Exchange Charges,Exchange Charges,-501.62,6599685.48
+2022-01-31,Trade Entry Taxes (STT/GST/Stamp/SEBI),Tax,-2037.96,6597647.52
+2022-02-01,Trade Exit: Take Profit Hit,Trading Profit,386224.48,6983872.0
+2022-02-01,Trade Exit Brokerage,Brokerage,-40.0,6983832.0
+2022-02-01,Trade Exit Exchange Charges,Exchange Charges,-530.77,6983301.22
+2022-02-01,Trade Exit Taxes (STT/GST/Stamp/SEBI),Tax,-2156.0,6981145.22
+2022-02-02,Trade Entry Brokerage,Brokerage,-40.0,6981105.22
+2022-02-02,Trade Entry Exchange Charges,Exchange Charges,-530.57,6980574.66
+2022-02-02,Trade Entry Taxes (STT/GST/Stamp/SEBI),Tax,-2155.16,6978419.5
+2022-02-04,Trade Exit: Momentum Loss Exit,Momentum Loss Exit,-53710.68,6924708.81
+2022-02-04,Trade Exit Brokerage,Brokerage,-40.0,6924668.81
+2022-02-04,Trade Exit Exchange Charges,Exchange Charges,-526.28,6924142.54
+2022-02-04,Trade Exit Taxes (STT/GST/Stamp/SEBI),Tax,-2137.79,6922004.74
+2022-02-09,Trade Entry Brokerage,Brokerage,-40.0,6921964.74
+2022-02-09,Trade Entry Exchange Charges,Exchange Charges,-526.07,6921438.67
+2022-02-09,Trade Entry Taxes (STT/GST/Stamp/SEBI),Tax,-2136.96,6919301.71
+2022-02-16,Trade Exit: Momentum Loss Exit,Trading Profit,29642.07,6948943.77
+2022-02-16,Trade Exit Brokerage,Brokerage,-40.0,6948903.77
+2022-02-16,Trade Exit Exchange Charges,Exchange Charges,-528.12,6948375.65
+2022-02-16,Trade Exit Taxes (STT/GST/Stamp/SEBI),Tax,-2145.25,6946230.4
+2022-02-25,Trade Entry Brokerage,Brokerage,-40.0,6946190.4
+2022-02-25,Trade Entry Exchange Charges,Exchange Charges,-527.91,6945662.49
+2022-02-25,Trade Entry Taxes (STT/GST/Stamp/SEBI),Tax,-2144.42,6943518.07
+2022-02-28,Trade Exit: Take Profit Hit,Trading Profit,439714.74,7383232.81
+2022-02-28,Trade Exit Brokerage,Brokerage,-40.0,7383192.81
+2022-02-28,Trade Exit Exchange Charges,Exchange Charges,-561.13,7382631.68
+2022-02-28,Trade Exit Taxes (STT/GST/Stamp/SEBI),Tax,-2278.87,7380352.81
+2022-03-08,Trade Entry Brokerage,Brokerage,-40.0,7380312.81
+2022-03-08,Trade Entry Exchange Charges,Exchange Charges,-560.91,7379751.9
+2022-03-08,Trade Entry Taxes (STT/GST/Stamp/SEBI),Tax,-2277.99,7377473.92
+2022-03-09,Trade Exit: Take Profit Hit,Trading Profit,507597.66,7885071.58
+2022-03-09,Trade Exit Brokerage,Brokerage,-40.0,7885031.58
+2022-03-09,Trade Exit Exchange Charges,Exchange Charges,-599.27,7884432.31
+2022-03-09,Trade Exit Taxes (STT/GST/Stamp/SEBI),Tax,-2433.28,7881999.03
+2022-03-10,Trade Entry Brokerage,Brokerage,-40.0,7881959.03
+2022-03-10,Trade Entry Exchange Charges,Exchange Charges,-599.03,7881360.0
+2022-03-10,Trade Entry Taxes (STT/GST/Stamp/SEBI),Tax,-2432.33,7878927.67
+2022-03-14,Trade Exit: Take Profit Hit,Trading Profit,534959.86,8413887.53
+2022-03-14,Trade Exit Brokerage,Brokerage,-40.0,8413847.53
+2022-03-14,Trade Exit Exchange Charges,Exchange Charges,-639.46,8413208.07
+2022-03-14,Trade Exit Taxes (STT/GST/Stamp/SEBI),Tax,-2595.98,8410612.09
+2022-03-16,Trade Entry Brokerage,Brokerage,-40.0,8410572.09
+2022-03-16,Trade Entry Exchange Charges,Exchange Charges,-639.21,8409932.88
+2022-03-16,Trade Entry Taxes (STT/GST/Stamp/SEBI),Tax,-2594.98,8407337.9
+2022-03-17,Trade Exit: Take Profit Hit,Trading Profit,634955.45,9042293.35
+2022-03-17,Trade Exit Brokerage,Brokerage,-40.0,9042253.35
+2022-03-17,Trade Exit Exchange Charges,Exchange Charges,-687.21,9041566.13
+2022-03-17,Trade Exit Taxes (STT/GST/Stamp/SEBI),Tax,-2789.33,9038776.8
+2022-03-22,Trade Entry Brokerage,Brokerage,-40.0,9038736.8
+2022-03-22,Trade Entry Exchange Charges,Exchange Charges,-686.95,9038049.85
+2022-03-22,Trade Entry Taxes (STT/GST/Stamp/SEBI),Tax,-2788.25,9035261.6
+2022-03-23,Trade Exit: Momentum Loss Exit,Trading Profit,122590.77,9157852.38
+2022-03-23,Trade Exit Brokerage,Brokerage,-40.0,9157812.38
+2022-03-23,Trade Exit Exchange Charges,Exchange Charges,-696.0,9157116.38
+2022-03-23,Trade Exit Taxes (STT/GST/Stamp/SEBI),Tax,-2824.89,9154291.49
+2022-03-29,Trade Entry Brokerage,Brokerage,-40.0,9154251.49
+2022-03-29,Trade Entry Exchange Charges,Exchange Charges,-695.73,9153555.76
+2022-03-29,Trade Entry Taxes (STT/GST/Stamp/SEBI),Tax,-2823.79,9150731.97
+2022-03-31,Trade Exit: Momentum Loss Exit,Trading Profit,310567.09,9461299.06
+2022-03-31,Trade Exit Brokerage,Brokerage,-40.0,9461259.06
+2022-03-31,Trade Exit Exchange Charges,Exchange Charges,-719.06,9460540.0
+2022-03-31,Trade Exit Taxes (STT/GST/Stamp/SEBI),Tax,-2918.25,9457621.75
+2022-04-01,Trade Entry Brokerage,Brokerage,-40.0,9457581.75
+2022-04-01,Trade Entry Exchange Charges,Exchange Charges,-718.78,9456862.97
+2022-04-01,Trade Entry Taxes (STT/GST/Stamp/SEBI),Tax,-2917.12,9453945.85
+2022-04-04,Trade Exit: Take Profit Hit,Trading Profit,664771.62,10118717.46
+2022-04-04,Trade Exit Brokerage,Brokerage,-40.0,10118677.46
+2022-04-04,Trade Exit Exchange Charges,Exchange Charges,-769.02,10117908.44
+2022-04-04,Trade Exit Taxes (STT/GST/Stamp/SEBI),Tax,-3120.53,10114787.91
+2022-04-08,Trade Entry Brokerage,Brokerage,-40.0,10114747.91
+2022-04-08,Trade Entry Exchange Charges,Exchange Charges,-768.72,10113979.19
+2022-04-08,Trade Entry Taxes (STT/GST/Stamp/SEBI),Tax,-3119.32,10110859.87
+2022-04-12,Trade Exit: Momentum Loss Exit,Momentum Loss Exit,-158053.01,9952806.86
+2022-04-12,Trade Exit Brokerage,Brokerage,-40.0,9952766.86
+2022-04-12,Trade Exit Exchange Charges,Exchange Charges,-756.41,9952010.44
+2022-04-12,Trade Exit Taxes (STT/GST/Stamp/SEBI),Tax,-3069.48,9948940.96
+2022-04-20,Trade Entry Brokerage,Brokerage,-40.0,9948900.96
+2022-04-20,Trade Entry Exchange Charges,Exchange Charges,-756.12,9948144.84
+2022-04-20,Trade Entry Taxes (STT/GST/Stamp/SEBI),Tax,-3068.29,9945076.55
+2022-04-21,Trade Exit: Take Profit Hit,Trading Profit,513371.94,10458448.5
+2022-04-21,Trade Exit Brokerage,Brokerage,-40.0,10458408.5
+2022-04-21,Trade Exit Exchange Charges,Exchange Charges,-794.84,10457613.65
+2022-04-21,Trade Exit Taxes (STT/GST/Stamp/SEBI),Tax,-3225.06,10454388.6
+2022-04-26,Trade Entry Brokerage,Brokerage,-40.0,10454348.6
+2022-04-26,Trade Entry Exchange Charges,Exchange Charges,-794.53,10453554.07
+2022-04-26,Trade Entry Taxes (STT/GST/Stamp/SEBI),Tax,-3223.81,10450330.26
+2022-04-27,Trade Exit: Momentum Loss Exit,Trading Profit,85784.13,10536114.38
+2022-04-27,Trade Exit Brokerage,Brokerage,-40.0,10536074.38
+2022-04-27,Trade Exit Exchange Charges,Exchange Charges,-800.74,10535273.64
+2022-04-27,Trade Exit Taxes (STT/GST/Stamp/SEBI),Tax,-3248.95,10532024.69
+2022-04-28,Trade Entry Brokerage,Brokerage,-40.0,10531984.69
+2022-04-28,Trade Entry Exchange Charges,Exchange Charges,-800.43,10531184.25
+2022-04-28,Trade Entry Taxes (STT/GST/Stamp/SEBI),Tax,-3247.69,10527936.56
+2022-04-29,Trade Exit: Momentum Loss Exit,Trading Profit,87406.49,10615343.05
+2022-04-29,Trade Exit Brokerage,Brokerage,-40.0,10615303.05
+2022-04-29,Trade Exit Exchange Charges,Exchange Charges,-806.77,10614496.28
+2022-04-29,Trade Exit Taxes (STT/GST/Stamp/SEBI),Tax,-3273.33,10611222.95
+2022-05-17,Trade Entry Brokerage,Brokerage,-40.0,10611182.95
+2022-05-17,Trade Entry Exchange Charges,Exchange Charges,-806.45,10610376.5
+2022-05-17,Trade Entry Taxes (STT/GST/Stamp/SEBI),Tax,-3272.06,10607104.44
+2022-05-18,Trade Exit: Momentum Loss Exit,Trading Profit,493361.78,11100466.22
+2022-05-18,Trade Exit Brokerage,Brokerage,-40.0,11100426.22
+2022-05-18,Trade Exit Exchange Charges,Exchange Charges,-843.64,11099582.58
+2022-05-18,Trade Exit Taxes (STT/GST/Stamp/SEBI),Tax,-3422.59,11096159.99
+2022-05-20,Trade Entry Brokerage,Brokerage,-40.0,11096119.99
+2022-05-20,Trade Entry Exchange Charges,Exchange Charges,-843.31,11095276.69
+2022-05-20,Trade Entry Taxes (STT/GST/Stamp/SEBI),Tax,-3421.27,11091855.42
+2022-05-23,Trade Exit: Take Profit Hit,Trading Profit,628341.86,11720197.28
+2022-05-23,Trade Exit Brokerage,Brokerage,-40.0,11720157.28
+2022-05-23,Trade Exit Exchange Charges,Exchange Charges,-890.73,11719266.55
+2022-05-23,Trade Exit Taxes (STT/GST/Stamp/SEBI),Tax,-3613.27,11715653.28
+2022-05-26,Trade Entry Brokerage,Brokerage,-40.0,11715613.28
+2022-05-26,Trade Entry Exchange Charges,Exchange Charges,-890.39,11714722.89
+2022-05-26,Trade Entry Taxes (STT/GST/Stamp/SEBI),Tax,-3611.87,11711111.02
+2022-05-30,Trade Exit: Take Profit Hit,Trading Profit,960476.68,12671587.69
+2022-05-30,Trade Exit Brokerage,Brokerage,-40.0,12671547.69
+2022-05-30,Trade Exit Exchange Charges,Exchange Charges,-963.04,12670584.65
+2022-05-30,Trade Exit Taxes (STT/GST/Stamp/SEBI),Tax,-3905.99,12666678.66
+2022-06-02,Trade Entry Brokerage,Brokerage,-40.0,12666638.66
+2022-06-02,Trade Entry Exchange Charges,Exchange Charges,-962.67,12665675.99
+2022-06-02,Trade Entry Taxes (STT/GST/Stamp/SEBI),Tax,-3904.48,12661771.51
+2022-06-03,Trade Exit: Momentum Loss Exit,Trading Profit,177268.36,12839039.86
+2022-06-03,Trade Exit Brokerage,Brokerage,-40.0,12838999.86
+2022-06-03,Trade Exit Exchange Charges,Exchange Charges,-975.77,12838024.09
+2022-06-03,Trade Exit Taxes (STT/GST/Stamp/SEBI),Tax,-3957.52,12834066.58
+2022-06-09,Trade Entry Brokerage,Brokerage,-40.0,12834026.58
+2022-06-09,Trade Entry Exchange Charges,Exchange Charges,-975.39,12833051.19
+2022-06-09,Trade Entry Taxes (STT/GST/Stamp/SEBI),Tax,-3955.99,12829095.2
+2022-06-14,Trade Exit: Momentum Loss Exit,Momentum Loss Exit,-1021175.93,11807919.27
+2022-06-14,Trade Exit Brokerage,Brokerage,-40.0,11807879.27
+2022-06-14,Trade Exit Exchange Charges,Exchange Charges,-897.4,11806981.87
+2022-06-14,Trade Exit Taxes (STT/GST/Stamp/SEBI),Tax,-3640.26,11803341.61
+2022-06-21,Trade Entry Brokerage,Brokerage,-40.0,11803301.61
+2022-06-21,Trade Entry Exchange Charges,Exchange Charges,-897.05,11802404.56
+2022-06-21,Trade Entry Taxes (STT/GST/Stamp/SEBI),Tax,-3638.85,11798765.7
+2022-06-22,Trade Exit: Momentum Loss Exit,Trading Profit,96988.52,11895754.23
+2022-06-22,Trade Exit Brokerage,Brokerage,-40.0,11895714.23
+2022-06-22,Trade Exit Exchange Charges,Exchange Charges,-904.08,11894810.15
+2022-06-22,Trade Exit Taxes (STT/GST/Stamp/SEBI),Tax,-3667.29,11891142.87
+2022-06-23,Trade Entry Brokerage,Brokerage,-40.0,11891102.87
+2022-06-23,Trade Entry Exchange Charges,Exchange Charges,-903.73,11890199.14
+2022-06-23,Trade Entry Taxes (STT/GST/Stamp/SEBI),Tax,-3665.87,11886533.27
+2022-06-27,Trade Exit: Take Profit Hit,Trading Profit,619379.17,12505912.45
+2022-06-27,Trade Exit Brokerage,Brokerage,-40.0,12505872.45
+2022-06-27,Trade Exit Exchange Charges,Exchange Charges,-950.45,12504922.0
+2022-06-27,Trade Exit Taxes (STT/GST/Stamp/SEBI),Tax,-3855.02,12501066.98
+2022-07-04,Trade Entry Brokerage,Brokerage,-40.0,12501026.98
+2022-07-04,Trade Entry Exchange Charges,Exchange Charges,-950.08,12500076.9
+2022-07-04,Trade Entry Taxes (STT/GST/Stamp/SEBI),Tax,-3853.53,12496223.37
+2022-07-05,Trade Exit: Momentum Loss Exit,Trading Profit,106665.07,12602888.44
+2022-07-05,Trade Exit Brokerage,Brokerage,-40.0,12602848.44
+2022-07-05,Trade Exit Exchange Charges,Exchange Charges,-957.82,12601890.62
+2022-07-05,Trade Exit Taxes (STT/GST/Stamp/SEBI),Tax,-3884.86,12598005.77
+2022-07-06,Trade Entry Brokerage,Brokerage,-40.0,12597965.77
+2022-07-06,Trade Entry Exchange Charges,Exchange Charges,-957.45,12597008.32
+2022-07-06,Trade Entry Taxes (STT/GST/Stamp/SEBI),Tax,-3883.35,12593124.96
+2022-07-08,Trade Exit: Take Profit Hit,Trading Profit,643845.81,13236970.77
+2022-07-08,Trade Exit Brokerage,Brokerage,-40.0,13236930.77
+2022-07-08,Trade Exit Exchange Charges,Exchange Charges,-1006.01,13235924.76
+2022-07-08,Trade Exit Taxes (STT/GST/Stamp/SEBI),Tax,-4079.95,13231844.81
+2022-07-15,Trade Entry Brokerage,Brokerage,-40.0,13231804.81
+2022-07-15,Trade Entry Exchange Charges,Exchange Charges,-1005.62,13230799.19
+2022-07-15,Trade Entry Taxes (STT/GST/Stamp/SEBI),Tax,-4078.37,13226720.82
+2022-07-19,Trade Exit: Take Profit Hit,Trading Profit,674203.53,13900924.35
+2022-07-19,Trade Exit Brokerage,Brokerage,-40.0,13900884.35
+2022-07-19,Trade Exit Exchange Charges,Exchange Charges,-1056.47,13899827.88
+2022-07-19,Trade Exit Taxes (STT/GST/Stamp/SEBI),Tax,-4284.24,13895543.64
+2022-07-20,Trade Entry Brokerage,Brokerage,-40.0,13895503.64
+2022-07-20,Trade Entry Exchange Charges,Exchange Charges,-1056.06,13894447.58
+2022-07-20,Trade Entry Taxes (STT/GST/Stamp/SEBI),Tax,-4282.58,13890165.0
+2022-07-25,Trade Exit: Momentum Loss Exit,Trading Profit,507777.74,14397942.74
+2022-07-25,Trade Exit Brokerage,Brokerage,-40.0,14397902.74
+2022-07-25,Trade Exit Exchange Charges,Exchange Charges,-1094.24,14396808.5
+2022-07-25,Trade Exit Taxes (STT/GST/Stamp/SEBI),Tax,-4437.16,14392371.34
+2022-07-27,Trade Entry Brokerage,Brokerage,-40.0,14392331.34
+2022-07-27,Trade Entry Exchange Charges,Exchange Charges,-1093.82,14391237.52
+2022-07-27,Trade Entry Taxes (STT/GST/Stamp/SEBI),Tax,-4435.44,14386802.07
+2022-07-28,Trade Exit: Take Profit Hit,Trading Profit,832735.51,15219537.59
+2022-07-28,Trade Exit Brokerage,Brokerage,-40.0,15219497.59
+2022-07-28,Trade Exit Exchange Charges,Exchange Charges,-1156.68,15218340.9
+2022-07-28,Trade Exit Taxes (STT/GST/Stamp/SEBI),Tax,-4689.95,15213650.96
+2022-07-29,Trade Entry Brokerage,Brokerage,-40.0,15213610.96
+2022-07-29,Trade Entry Exchange Charges,Exchange Charges,-1156.24,15212454.72
+2022-07-29,Trade Entry Taxes (STT/GST/Stamp/SEBI),Tax,-4688.14,15207766.58
+2022-08-03,Trade Exit: Take Profit Hit,Trading Profit,804930.02,16012696.6
+2022-08-03,Trade Exit Brokerage,Brokerage,-40.0,16012656.6
+2022-08-03,Trade Exit Exchange Charges,Exchange Charges,-1216.96,16011439.64
+2022-08-03,Trade Exit Taxes (STT/GST/Stamp/SEBI),Tax,-4933.99,16006505.65
+2022-08-08,Trade Entry Brokerage,Brokerage,-40.0,16006465.65
+2022-08-08,Trade Entry Exchange Charges,Exchange Charges,-1216.49,16005249.15
+2022-08-08,Trade Entry Taxes (STT/GST/Stamp/SEBI),Tax,-4932.08,16000317.07
+2022-08-10,Trade Exit: Momentum Loss Exit,Trading Profit,235163.72,16235480.79
+2022-08-10,Trade Exit Brokerage,Brokerage,-40.0,16235440.79
+2022-08-10,Trade Exit Exchange Charges,Exchange Charges,-1233.9,16234206.9
+2022-08-10,Trade Exit Taxes (STT/GST/Stamp/SEBI),Tax,-5002.53,16229204.36
+2022-08-11,Trade Entry Brokerage,Brokerage,-40.0,16229164.36
+2022-08-11,Trade Entry Exchange Charges,Exchange Charges,-1233.42,16227930.94
+2022-08-11,Trade Entry Taxes (STT/GST/Stamp/SEBI),Tax,-5000.6,16222930.34
+2022-08-25,Trade Exit: Momentum Loss Exit,Momentum Loss Exit,-32486.7,16190443.64
+2022-08-25,Trade Exit Brokerage,Brokerage,-40.0,16190403.64
+2022-08-25,Trade Exit Exchange Charges,Exchange Charges,-1230.47,16189173.17
+2022-08-25,Trade Exit Taxes (STT/GST/Stamp/SEBI),Tax,-4988.68,16184184.49
+2022-08-30,Trade Entry Brokerage,Brokerage,-40.0,16184144.49
+2022-08-30,Trade Entry Exchange Charges,Exchange Charges,-1230.0,16182914.5
+2022-08-30,Trade Entry Taxes (STT/GST/Stamp/SEBI),Tax,-4986.75,16177927.75
+2022-09-01,Trade Exit: Momentum Loss Exit,Trading Profit,431832.59,16609760.33
+2022-09-01,Trade Exit Brokerage,Brokerage,-40.0,16609720.33
+2022-09-01,Trade Exit Exchange Charges,Exchange Charges,-1262.34,16608457.99
+2022-09-01,Trade Exit Taxes (STT/GST/Stamp/SEBI),Tax,-5117.69,16603340.3
+2022-09-05,Trade Entry Brokerage,Brokerage,-40.0,16603300.3
+2022-09-05,Trade Entry Exchange Charges,Exchange Charges,-1261.85,16602038.45
+2022-09-05,Trade Entry Taxes (STT/GST/Stamp/SEBI),Tax,-5115.72,16596922.73
+2022-09-06,Trade Exit: Momentum Loss Exit,Trading Profit,222010.29,16818933.02
+2022-09-06,Trade Exit Brokerage,Brokerage,-40.0,16818893.02
+2022-09-06,Trade Exit Exchange Charges,Exchange Charges,-1278.24,16817614.78
+2022-09-06,Trade Exit Taxes (STT/GST/Stamp/SEBI),Tax,-5182.05,16812432.73
+2022-09-08,Trade Entry Brokerage,Brokerage,-40.0,16812392.73
+2022-09-08,Trade Entry Exchange Charges,Exchange Charges,-1277.74,16811114.99
+2022-09-08,Trade Entry Taxes (STT/GST/Stamp/SEBI),Tax,-5180.05,16805934.94
+2022-09-13,Trade Exit: Take Profit Hit,Trading Profit,885878.76,17691813.7
+2022-09-13,Trade Exit Brokerage,Brokerage,-40.0,17691773.7
+2022-09-13,Trade Exit Exchange Charges,Exchange Charges,-1344.58,17690429.13
+2022-09-13,Trade Exit Taxes (STT/GST/Stamp/SEBI),Tax,-5450.62,17684978.51
+2022-09-19,Trade Entry Brokerage,Brokerage,-40.0,17684938.51
+2022-09-19,Trade Entry Exchange Charges,Exchange Charges,-1344.06,17683594.45
+2022-09-19,Trade Entry Taxes (STT/GST/Stamp/SEBI),Tax,-5448.51,17678145.94
+2022-09-21,Trade Exit: Momentum Loss Exit,Trading Profit,369562.63,18047708.56
+2022-09-21,Trade Exit Brokerage,Brokerage,-40.0,18047668.56
+2022-09-21,Trade Exit Exchange Charges,Exchange Charges,-1371.63,18046296.94
+2022-09-21,Trade Exit Taxes (STT/GST/Stamp/SEBI),Tax,-5560.12,18040736.82
+2022-09-30,Trade Entry Brokerage,Brokerage,-40.0,18040696.82
+2022-09-30,Trade Entry Exchange Charges,Exchange Charges,-1371.1,18039325.72
+2022-09-30,Trade Entry Taxes (STT/GST/Stamp/SEBI),Tax,-5557.97,18033767.75
+2022-10-03,Trade Exit: Momentum Loss Exit,Trading Profit,235003.36,18268771.11
+2022-10-03,Trade Exit Brokerage,Brokerage,-40.0,18268731.11
+2022-10-03,Trade Exit Exchange Charges,Exchange Charges,-1388.43,18267342.69
+2022-10-03,Trade Exit Taxes (STT/GST/Stamp/SEBI),Tax,-5628.14,18261714.55
+2022-10-04,Trade Entry Brokerage,Brokerage,-40.0,18261674.55
+2022-10-04,Trade Entry Exchange Charges,Exchange Charges,-1387.89,18260286.66
+2022-10-04,Trade Entry Taxes (STT/GST/Stamp/SEBI),Tax,-5625.96,18254660.7
+2022-10-06,Trade Exit: Take Profit Hit,Trading Profit,923672.93,19178333.62
+2022-10-06,Trade Exit Brokerage,Brokerage,-40.0,19178293.62
+2022-10-06,Trade Exit Exchange Charges,Exchange Charges,-1457.55,19176836.07
+2022-10-06,Trade Exit Taxes (STT/GST/Stamp/SEBI),Tax,-5907.99,19170928.08
+2022-10-12,Trade Entry Brokerage,Brokerage,-40.0,19170888.08
+2022-10-12,Trade Entry Exchange Charges,Exchange Charges,-1456.99,19169431.09
+2022-10-12,Trade Entry Taxes (STT/GST/Stamp/SEBI),Tax,-5905.71,19163525.38
+2022-10-13,Trade Exit: Momentum Loss Exit,Trading Profit,56848.75,19220374.13
+2022-10-13,Trade Exit Brokerage,Brokerage,-40.0,19220334.13
+2022-10-13,Trade Exit Exchange Charges,Exchange Charges,-1460.75,19218873.38
+2022-10-13,Trade Exit Taxes (STT/GST/Stamp/SEBI),Tax,-5920.92,19212952.45
+2022-10-14,Trade Entry Brokerage,Brokerage,-40.0,19212912.45
+2022-10-14,Trade Entry Exchange Charges,Exchange Charges,-1460.18,19211452.27
+2022-10-14,Trade Entry Taxes (STT/GST/Stamp/SEBI),Tax,-5918.64,19205533.63
+2022-10-18,Trade Exit: Take Profit Hit,Trading Profit,1169236.66,20374770.29
+2022-10-18,Trade Exit Brokerage,Brokerage,-40.0,20374730.29
+2022-10-18,Trade Exit Exchange Charges,Exchange Charges,-1548.48,20373181.8
+2022-10-18,Trade Exit Taxes (STT/GST/Stamp/SEBI),Tax,-6276.11,20366905.69
+2022-10-24,Trade Entry Brokerage,Brokerage,-40.0,20366865.69
+2022-10-24,Trade Entry Exchange Charges,Exchange Charges,-1547.88,20365317.81
+2022-10-24,Trade Entry Taxes (STT/GST/Stamp/SEBI),Tax,-6273.69,20359044.12
+2022-10-25,Trade Exit: Momentum Loss Exit,Trading Profit,160855.1,20519899.22
+2022-10-25,Trade Exit Brokerage,Brokerage,-40.0,20519859.22
+2022-10-25,Trade Exit Exchange Charges,Exchange Charges,-1559.51,20518299.7
+2022-10-25,Trade Exit Taxes (STT/GST/Stamp/SEBI),Tax,-6320.76,20511978.94
+2022-10-31,Trade Entry Brokerage,Brokerage,-40.0,20511938.94
+2022-10-31,Trade Entry Exchange Charges,Exchange Charges,-1558.91,20510380.03
+2022-10-31,Trade Entry Taxes (STT/GST/Stamp/SEBI),Tax,-6318.33,20504061.7
+2022-11-02,Trade Exit: Momentum Loss Exit,Trading Profit,647655.72,21151717.43
+2022-11-02,Trade Exit Brokerage,Brokerage,-40.0,21151677.43
+2022-11-02,Trade Exit Exchange Charges,Exchange Charges,-1607.53,21150069.9
+2022-11-02,Trade Exit Taxes (STT/GST/Stamp/SEBI),Tax,-6515.16,21143554.73
+2022-11-11,Trade Entry Brokerage,Brokerage,-40.0,21143514.73
+2022-11-11,Trade Entry Exchange Charges,Exchange Charges,-1606.91,21141907.82
+2022-11-11,Trade Entry Taxes (STT/GST/Stamp/SEBI),Tax,-6512.65,21135395.18
+2022-11-14,Trade Exit: Momentum Loss Exit,Trading Profit,702388.93,21837784.11
+2022-11-14,Trade Exit Brokerage,Brokerage,-40.0,21837744.11
+2022-11-14,Trade Exit Exchange Charges,Exchange Charges,-1659.67,21836084.44
+2022-11-14,Trade Exit Taxes (STT/GST/Stamp/SEBI),Tax,-6726.25,21829358.19
+2022-11-24,Trade Entry Brokerage,Brokerage,-40.0,21829318.19
+2022-11-24,Trade Entry Exchange Charges,Exchange Charges,-1659.03,21827659.16
+2022-11-24,Trade Entry Taxes (STT/GST/Stamp/SEBI),Tax,-6723.66,21820935.5
+2022-11-30,Trade Exit: Take Profit Hit,Trading Profit,1137118.1,22958053.59
+2022-11-30,Trade Exit Brokerage,Brokerage,-40.0,22958013.59
+2022-11-30,Trade Exit Exchange Charges,Exchange Charges,-1744.81,22956268.78
+2022-11-30,Trade Exit Taxes (STT/GST/Stamp/SEBI),Tax,-7070.93,22949197.85
+2022-12-13,Trade Entry Brokerage,Brokerage,-40.0,22949157.85
+2022-12-13,Trade Entry Exchange Charges,Exchange Charges,-1744.14,22947413.71
+2022-12-13,Trade Entry Taxes (STT/GST/Stamp/SEBI),Tax,-7068.21,22940345.5
+2022-12-20,Trade Exit: Momentum Loss Exit,Momentum Loss Exit,-323453.47,22616892.03
+2022-12-20,Trade Exit Brokerage,Brokerage,-40.0,22616852.03
+2022-12-20,Trade Exit Exchange Charges,Exchange Charges,-1718.88,22615133.14
+2022-12-20,Trade Exit Taxes (STT/GST/Stamp/SEBI),Tax,-6965.97,22608167.18
+2022-12-26,Trade Entry Brokerage,Brokerage,-40.0,22608127.18
+2022-12-26,Trade Entry Exchange Charges,Exchange Charges,-1718.22,22606408.96
+2022-12-26,Trade Entry Taxes (STT/GST/Stamp/SEBI),Tax,-6963.28,22599445.68
+2022-12-28,Trade Exit: Momentum Loss Exit,Trading Profit,807362.97,23406808.64
+2022-12-28,Trade Exit Brokerage,Brokerage,-40.0,23406768.64
+2022-12-28,Trade Exit Exchange Charges,Exchange Charges,-1778.92,23404989.73
+2022-12-28,Trade Exit Taxes (STT/GST/Stamp/SEBI),Tax,-7209.01,23397780.72
+2023-01-02,Trade Entry Brokerage,Brokerage,-40.0,23397740.72
+2023-01-02,Trade Entry Exchange Charges,Exchange Charges,-1778.23,23395962.49
+2023-01-02,Trade Entry Taxes (STT/GST/Stamp/SEBI),Tax,-7206.23,23388756.26
+2023-01-05,Trade Exit: Momentum Loss Exit,Momentum Loss Exit,-377166.33,23011589.93
+2023-01-05,Trade Exit Brokerage,Brokerage,-40.0,23011549.93
+2023-01-05,Trade Exit Exchange Charges,Exchange Charges,-1748.88,23009801.04
+2023-01-05,Trade Exit Taxes (STT/GST/Stamp/SEBI),Tax,-7087.41,23002713.64
+2023-01-09,Trade Entry Brokerage,Brokerage,-40.0,23002673.64
+2023-01-09,Trade Entry Exchange Charges,Exchange Charges,-1748.21,23000925.43
+2023-01-09,Trade Entry Taxes (STT/GST/Stamp/SEBI),Tax,-7084.67,22993840.76
+2023-01-10,Trade Exit: Momentum Loss Exit,Trading Profit,158384.31,23152225.07
+2023-01-10,Trade Exit Brokerage,Brokerage,-40.0,23152185.07
+2023-01-10,Trade Exit Exchange Charges,Exchange Charges,-1759.57,23150425.5
+2023-01-10,Trade Exit Taxes (STT/GST/Stamp/SEBI),Tax,-7130.68,23143294.82
+2023-01-13,Trade Entry Brokerage,Brokerage,-40.0,23143254.82
+2023-01-13,Trade Entry Exchange Charges,Exchange Charges,-1758.89,23141495.93
+2023-01-13,Trade Entry Taxes (STT/GST/Stamp/SEBI),Tax,-7127.93,23134368.0
+2023-01-16,Trade Exit: Momentum Loss Exit,Trading Profit,103476.3,23237844.3
+2023-01-16,Trade Exit Brokerage,Brokerage,-40.0,23237804.3
+2023-01-16,Trade Exit Exchange Charges,Exchange Charges,-1766.08,23236038.23
+2023-01-16,Trade Exit Taxes (STT/GST/Stamp/SEBI),Tax,-7157.02,23228881.21
+2023-01-17,Trade Entry Brokerage,Brokerage,-40.0,23228841.21
+2023-01-17,Trade Entry Exchange Charges,Exchange Charges,-1765.39,23227075.81
+2023-01-17,Trade Entry Taxes (STT/GST/Stamp/SEBI),Tax,-7154.26,23219921.55
+2023-01-19,Trade Exit: Momentum Loss Exit,Trading Profit,592068.18,23811989.73
+2023-01-19,Trade Exit Brokerage,Brokerage,-40.0,23811949.73
+2023-01-19,Trade Exit Exchange Charges,Exchange Charges,-1809.71,23810140.02
+2023-01-19,Trade Exit Taxes (STT/GST/Stamp/SEBI),Tax,-7333.67,23802806.35
+2023-01-23,Trade Entry Brokerage,Brokerage,-40.0,23802766.35
+2023-01-23,Trade Entry Exchange Charges,Exchange Charges,-1809.01,23800957.34
+2023-01-23,Trade Entry Taxes (STT/GST/Stamp/SEBI),Tax,-7330.85,23793626.49
+2023-02-07,Trade Exit: Momentum Loss Exit,Momentum Loss Exit,-279459.25,23514167.24
+2023-02-07,Trade Exit Brokerage,Brokerage,-40.0,23514127.24
+2023-02-07,Trade Exit Exchange Charges,Exchange Charges,-1787.08,23512340.16
+2023-02-07,Trade Exit Taxes (STT/GST/Stamp/SEBI),Tax,-7242.04,23505098.13
+2023-02-08,Trade Entry Brokerage,Brokerage,-40.0,23505058.13
+2023-02-08,Trade Entry Exchange Charges,Exchange Charges,-1786.39,23503271.74
+2023-02-08,Trade Entry Taxes (STT/GST/Stamp/SEBI),Tax,-7239.25,23496032.49
+2023-02-10,Trade Exit: Momentum Loss Exit,Trading Profit,309055.51,23805088.0
+2023-02-10,Trade Exit Brokerage,Brokerage,-40.0,23805048.0
+2023-02-10,Trade Exit Exchange Charges,Exchange Charges,-1809.19,23803238.81
+2023-02-10,Trade Exit Taxes (STT/GST/Stamp/SEBI),Tax,-7331.55,23795907.26
+2023-02-14,Trade Entry Brokerage,Brokerage,-40.0,23795867.26
+2023-02-14,Trade Entry Exchange Charges,Exchange Charges,-1808.49,23794058.77
+2023-02-14,Trade Entry Taxes (STT/GST/Stamp/SEBI),Tax,-7328.72,23786730.05
+2023-02-17,Trade Exit: Momentum Loss Exit,Trading Profit,448021.6,24234751.65
+2023-02-17,Trade Exit Brokerage,Brokerage,-40.0,24234711.65
+2023-02-17,Trade Exit Exchange Charges,Exchange Charges,-1841.84,24232869.81
+2023-02-17,Trade Exit Taxes (STT/GST/Stamp/SEBI),Tax,-7463.75,24225406.06
+2023-03-01,Trade Entry Brokerage,Brokerage,-40.0,24225366.06
+2023-03-01,Trade Entry Exchange Charges,Exchange Charges,-1841.13,24223524.93
+2023-03-01,Trade Entry Taxes (STT/GST/Stamp/SEBI),Tax,-7460.87,24216064.05
+2023-03-14,Trade Exit: Momentum Loss Exit,Momentum Loss Exit,-885199.9,23330864.15
+2023-03-14,Trade Exit Brokerage,Brokerage,-40.0,23330824.15
+2023-03-14,Trade Exit Exchange Charges,Exchange Charges,-1773.15,23329051.01
+2023-03-14,Trade Exit Taxes (STT/GST/Stamp/SEBI),Tax,-7185.64,23321865.37
+2023-03-17,Trade Entry Brokerage,Brokerage,-40.0,23321825.37
+2023-03-17,Trade Entry Exchange Charges,Exchange Charges,-1772.46,23320052.91
+2023-03-17,Trade Entry Taxes (STT/GST/Stamp/SEBI),Tax,-7182.87,23312870.04
+2023-03-23,Trade Exit: Momentum Loss Exit,Trading Profit,231637.91,23544507.95
+2023-03-23,Trade Exit Brokerage,Brokerage,-40.0,23544467.95
+2023-03-23,Trade Exit Exchange Charges,Exchange Charges,-1789.38,23542678.57
+2023-03-23,Trade Exit Taxes (STT/GST/Stamp/SEBI),Tax,-7251.37,23535427.19
+2023-03-29,Trade Entry Brokerage,Brokerage,-40.0,23535387.19
+2023-03-29,Trade Entry Exchange Charges,Exchange Charges,-1788.69,23533598.5
+2023-03-29,Trade Entry Taxes (STT/GST/Stamp/SEBI),Tax,-7248.58,23526349.92
+2023-04-03,Trade Exit: Take Profit Hit,Trading Profit,1226341.28,24752691.19
+2023-04-03,Trade Exit Brokerage,Brokerage,-40.0,24752651.19
+2023-04-03,Trade Exit Exchange Charges,Exchange Charges,-1881.2,24750769.99
+2023-04-03,Trade Exit Taxes (STT/GST/Stamp/SEBI),Tax,-7623.11,24743146.88
+2023-04-05,Trade Entry Brokerage,Brokerage,-40.0,24743106.88
+2023-04-05,Trade Entry Exchange Charges,Exchange Charges,-1880.48,24741226.4
+2023-04-05,Trade Entry Taxes (STT/GST/Stamp/SEBI),Tax,-7620.17,24733606.23
+2023-04-17,Trade Exit: Momentum Loss Exit,Trading Profit,672158.02,25405764.25
+2023-04-17,Trade Exit Brokerage,Brokerage,-40.0,25405724.25
+2023-04-17,Trade Exit Exchange Charges,Exchange Charges,-1930.84,25403793.41
+2023-04-17,Trade Exit Taxes (STT/GST/Stamp/SEBI),Tax,-7824.05,25395969.37
+2023-04-24,Trade Entry Brokerage,Brokerage,-40.0,25395929.37
+2023-04-24,Trade Entry Exchange Charges,Exchange Charges,-1930.09,25393999.27
+2023-04-24,Trade Entry Taxes (STT/GST/Stamp/SEBI),Tax,-7821.03,25386178.24
+2023-05-02,Trade Exit: Take Profit Hit,Trading Profit,1462879.38,26849057.62
+2023-05-02,Trade Exit Brokerage,Brokerage,-40.0,26849017.62
+2023-05-02,Trade Exit Exchange Charges,Exchange Charges,-2040.53,26846977.09
+2023-05-02,Trade Exit Taxes (STT/GST/Stamp/SEBI),Tax,-8268.12,26838708.97
+2023-05-04,Trade Entry Brokerage,Brokerage,-40.0,26838668.97
+2023-05-04,Trade Entry Exchange Charges,Exchange Charges,-2039.74,26836629.23
+2023-05-04,Trade Entry Taxes (STT/GST/Stamp/SEBI),Tax,-8264.93,26828364.3
+2023-05-09,Trade Exit: Momentum Loss Exit,Trading Profit,491014.68,27319378.98
+2023-05-09,Trade Exit Brokerage,Brokerage,-40.0,27319338.98
+2023-05-09,Trade Exit Exchange Charges,Exchange Charges,-2076.27,27317262.71
+2023-05-09,Trade Exit Taxes (STT/GST/Stamp/SEBI),Tax,-8412.83,27308849.88
+2023-05-15,Trade Entry Brokerage,Brokerage,-40.0,27308809.88
+2023-05-15,Trade Entry Exchange Charges,Exchange Charges,-2075.47,27306734.41
+2023-05-15,Trade Entry Taxes (STT/GST/Stamp/SEBI),Tax,-8409.59,27298324.82
+2023-05-18,Trade Exit: Momentum Loss Exit,Momentum Loss Exit,-525198.09,26773126.74
+2023-05-18,Trade Exit Brokerage,Brokerage,-40.0,26773086.74
+2023-05-18,Trade Exit Exchange Charges,Exchange Charges,-2034.76,26771051.98
+2023-05-18,Trade Exit Taxes (STT/GST/Stamp/SEBI),Tax,-8244.76,26762807.22
+2023-05-26,Trade Entry Brokerage,Brokerage,-40.0,26762767.22
+2023-05-26,Trade Entry Exchange Charges,Exchange Charges,-2033.97,26760733.25
+2023-05-26,Trade Entry Taxes (STT/GST/Stamp/SEBI),Tax,-8241.58,26752491.67
+2023-05-31,Trade Exit: Momentum Loss Exit,Trading Profit,647620.69,27400112.36
+2023-05-31,Trade Exit Brokerage,Brokerage,-40.0,27400072.36
+2023-05-31,Trade Exit Exchange Charges,Exchange Charges,-2082.41,27397989.95
+2023-05-31,Trade Exit Taxes (STT/GST/Stamp/SEBI),Tax,-8437.67,27389552.28
+2023-06-07,Trade Entry Brokerage,Brokerage,-40.0,27389512.28
+2023-06-07,Trade Entry Exchange Charges,Exchange Charges,-2081.61,27387430.68
+2023-06-07,Trade Entry Taxes (STT/GST/Stamp/SEBI),Tax,-8434.42,27378996.26
+2023-06-08,Trade Exit: Momentum Loss Exit,Trading Profit,47203.54,27426199.8
+2023-06-08,Trade Exit Brokerage,Brokerage,-40.0,27426159.8
+2023-06-08,Trade Exit Exchange Charges,Exchange Charges,-2084.39,27424075.41
+2023-06-08,Trade Exit Taxes (STT/GST/Stamp/SEBI),Tax,-8445.69,27415629.71
+2023-06-13,Trade Entry Brokerage,Brokerage,-40.0,27415589.71
+2023-06-13,Trade Entry Exchange Charges,Exchange Charges,-2083.59,27413506.13
+2023-06-13,Trade Entry Taxes (STT/GST/Stamp/SEBI),Tax,-8442.44,27405063.68
+2023-06-15,Trade Exit: Momentum Loss Exit,Trading Profit,166900.5,27571964.19
+2023-06-15,Trade Exit Brokerage,Brokerage,-40.0,27571924.19
+2023-06-15,Trade Exit Exchange Charges,Exchange Charges,-2095.47,27569828.72
+2023-06-15,Trade Exit Taxes (STT/GST/Stamp/SEBI),Tax,-8490.54,27561338.17
+2023-06-16,Trade Entry Brokerage,Brokerage,-40.0,27561298.17
+2023-06-16,Trade Entry Exchange Charges,Exchange Charges,-2094.66,27559203.51
+2023-06-16,Trade Entry Taxes (STT/GST/Stamp/SEBI),Tax,-8487.27,27550716.24
+2023-06-19,Trade Exit: Momentum Loss Exit,Trading Profit,218135.79,27768852.02
+2023-06-19,Trade Exit Brokerage,Brokerage,-40.0,27768812.02
+2023-06-19,Trade Exit Exchange Charges,Exchange Charges,-2110.43,27766701.59
+2023-06-19,Trade Exit Taxes (STT/GST/Stamp/SEBI),Tax,-8551.12,27758150.47
+2023-06-27,Trade Entry Brokerage,Brokerage,-40.0,27758110.47
+2023-06-27,Trade Entry Exchange Charges,Exchange Charges,-2109.62,27756000.85
+2023-06-27,Trade Entry Taxes (STT/GST/Stamp/SEBI),Tax,-8547.83,27747453.02
+2023-06-30,Trade Exit: Take Profit Hit,Trading Profit,1554632.11,29302085.13
+2023-06-30,Trade Exit Brokerage,Brokerage,-40.0,29302045.13
+2023-06-30,Trade Exit Exchange Charges,Exchange Charges,-2226.96,29299818.18
+2023-06-30,Trade Exit Taxes (STT/GST/Stamp/SEBI),Tax,-9022.87,29290795.31
+2023-07-03,Trade Entry Brokerage,Brokerage,-40.0,29290755.31
+2023-07-03,Trade Entry Exchange Charges,Exchange Charges,-2226.1,29288529.21
+2023-07-03,Trade Entry Taxes (STT/GST/Stamp/SEBI),Tax,-9019.39,29279509.82
+2023-07-05,Trade Exit: Momentum Loss Exit,Trading Profit,659744.03,29939253.85
+2023-07-05,Trade Exit Brokerage,Brokerage,-40.0,29939213.85
+2023-07-05,Trade Exit Exchange Charges,Exchange Charges,-2275.38,29936938.47
+2023-07-05,Trade Exit Taxes (STT/GST/Stamp/SEBI),Tax,-9218.91,29927719.56
+2023-07-06,Trade Entry Brokerage,Brokerage,-40.0,29927679.56
+2023-07-06,Trade Entry Exchange Charges,Exchange Charges,-2274.51,29925405.05
+2023-07-06,Trade Entry Taxes (STT/GST/Stamp/SEBI),Tax,-9215.36,29916189.69
+2023-07-12,Trade Exit: Momentum Loss Exit,Momentum Loss Exit,-51132.12,29865057.57
+2023-07-12,Trade Exit Brokerage,Brokerage,-40.0,29865017.57
+2023-07-12,Trade Exit Exchange Charges,Exchange Charges,-2269.74,29862747.83
+2023-07-12,Trade Exit Taxes (STT/GST/Stamp/SEBI),Tax,-9196.08,29853551.75
+2023-07-14,Trade Entry Brokerage,Brokerage,-40.0,29853511.75
+2023-07-14,Trade Entry Exchange Charges,Exchange Charges,-2268.87,29851242.88
+2023-07-14,Trade Entry Taxes (STT/GST/Stamp/SEBI),Tax,-9192.54,29842050.33
+2023-07-20,Trade Exit: Take Profit Hit,Trading Profit,1854418.99,31696469.33
+2023-07-20,Trade Exit Brokerage,Brokerage,-40.0,31696429.33
+2023-07-20,Trade Exit Exchange Charges,Exchange Charges,-2408.93,31694020.39
+2023-07-20,Trade Exit Taxes (STT/GST/Stamp/SEBI),Tax,-9759.57,31684260.82
+2023-07-26,Trade Entry Brokerage,Brokerage,-40.0,31684220.82
+2023-07-26,Trade Entry Exchange Charges,Exchange Charges,-2408.0,31681812.82
+2023-07-26,Trade Entry Taxes (STT/GST/Stamp/SEBI),Tax,-9755.81,31672057.01
+2023-07-28,Trade Exit: Momentum Loss Exit,Momentum Loss Exit,-188706.05,31483350.96
+2023-07-28,Trade Exit Brokerage,Brokerage,-40.0,31483310.96
+2023-07-28,Trade Exit Exchange Charges,Exchange Charges,-2392.73,31480918.22
+2023-07-28,Trade Exit Taxes (STT/GST/Stamp/SEBI),Tax,-9694.0,31471224.23
+2023-07-31,Trade Entry Brokerage,Brokerage,-40.0,31471184.23
+2023-07-31,Trade Entry Exchange Charges,Exchange Charges,-2391.81,31468792.41
+2023-07-31,Trade Entry Taxes (STT/GST/Stamp/SEBI),Tax,-9690.27,31459102.15
+2023-08-01,Trade Exit: Momentum Loss Exit,Trading Profit,284093.26,31743195.4
+2023-08-01,Trade Exit Brokerage,Brokerage,-40.0,31743155.4
+2023-08-01,Trade Exit Exchange Charges,Exchange Charges,-2412.48,31740742.92
+2023-08-01,Trade Exit Taxes (STT/GST/Stamp/SEBI),Tax,-9773.95,31730968.98
+2023-08-04,Trade Entry Brokerage,Brokerage,-40.0,31730928.98
+2023-08-04,Trade Entry Exchange Charges,Exchange Charges,-2411.55,31728517.42
+2023-08-04,Trade Entry Taxes (STT/GST/Stamp/SEBI),Tax,-9770.18,31718747.24
+2023-08-08,Trade Exit: Momentum Loss Exit,Trading Profit,589597.67,32308344.91
+2023-08-08,Trade Exit Brokerage,Brokerage,-40.0,32308304.91
+2023-08-08,Trade Exit Exchange Charges,Exchange Charges,-2455.43,32305849.47
+2023-08-08,Trade Exit Taxes (STT/GST/Stamp/SEBI),Tax,-9947.83,32295901.64
+2023-09-01,Trade Entry Brokerage,Brokerage,-40.0,32295861.64
+2023-09-01,Trade Entry Exchange Charges,Exchange Charges,-2454.49,32293407.15
+2023-09-01,Trade Entry Taxes (STT/GST/Stamp/SEBI),Tax,-9944.0,32283463.15
+2023-09-08,Trade Exit: Take Profit Hit,Trading Profit,1779095.9,34062559.05
+2023-09-08,Trade Exit Brokerage,Brokerage,-40.0,34062519.05
+2023-09-08,Trade Exit Exchange Charges,Exchange Charges,-2588.75,34059930.29
+2023-09-08,Trade Exit Taxes (STT/GST/Stamp/SEBI),Tax,-10487.57,34049442.73
+2023-09-11,Trade Entry Brokerage,Brokerage,-40.0,34049402.73
+2023-09-11,Trade Entry Exchange Charges,Exchange Charges,-2587.76,34046814.97
+2023-09-11,Trade Entry Taxes (STT/GST/Stamp/SEBI),Tax,-10483.53,34036331.44
+2023-09-18,Trade Exit: Momentum Loss Exit,Trading Profit,1023710.08,35060041.51
+2023-09-18,Trade Exit Brokerage,Brokerage,-40.0,35060001.51
+2023-09-18,Trade Exit Exchange Charges,Exchange Charges,-2664.56,35057336.95
+2023-09-18,Trade Exit Taxes (STT/GST/Stamp/SEBI),Tax,-10794.47,35046542.48
+2023-10-05,Trade Entry Brokerage,Brokerage,-40.0,35046502.48
+2023-10-05,Trade Entry Exchange Charges,Exchange Charges,-2663.54,35043838.94
+2023-10-05,Trade Entry Taxes (STT/GST/Stamp/SEBI),Tax,-10790.32,35033048.62
+2023-10-12,Trade Exit: Momentum Loss Exit,Trading Profit,1273150.34,36306198.96
+2023-10-12,Trade Exit Brokerage,Brokerage,-40.0,36306158.96
+2023-10-12,Trade Exit Exchange Charges,Exchange Charges,-2759.27,36303399.69
+2023-10-12,Trade Exit Taxes (STT/GST/Stamp/SEBI),Tax,-11177.89,36292221.8
+2023-10-27,Trade Entry Brokerage,Brokerage,-40.0,36292181.8
+2023-10-27,Trade Entry Exchange Charges,Exchange Charges,-2758.21,36289423.59
+2023-10-27,Trade Entry Taxes (STT/GST/Stamp/SEBI),Tax,-11173.59,36278250.0
+2023-10-31,Trade Exit: Momentum Loss Exit,Trading Profit,834697.4,37112947.4
+2023-10-31,Trade Exit Brokerage,Brokerage,-40.0,37112907.4
+2023-10-31,Trade Exit Exchange Charges,Exchange Charges,-2820.58,37110086.82
+2023-10-31,Trade Exit Taxes (STT/GST/Stamp/SEBI),Tax,-11426.11,37098660.71
+2023-11-02,Trade Entry Brokerage,Brokerage,-40.0,37098620.71
+2023-11-02,Trade Entry Exchange Charges,Exchange Charges,-2819.5,37095801.21
+2023-11-02,Trade Entry Taxes (STT/GST/Stamp/SEBI),Tax,-11421.72,37084379.49
+2023-11-07,Trade Exit: Momentum Loss Exit,Trading Profit,1586289.01,38670668.5
+2023-11-07,Trade Exit Brokerage,Brokerage,-40.0,38670628.5
+2023-11-07,Trade Exit Exchange Charges,Exchange Charges,-2938.97,38667689.53
+2023-11-07,Trade Exit Taxes (STT/GST/Stamp/SEBI),Tax,-11905.39,38655784.14
+2023-11-15,Trade Entry Brokerage,Brokerage,-40.0,38655744.14
+2023-11-15,Trade Entry Exchange Charges,Exchange Charges,-2937.84,38652806.3
+2023-11-15,Trade Entry Taxes (STT/GST/Stamp/SEBI),Tax,-11900.81,38640905.49
+2023-11-17,Trade Exit: Momentum Loss Exit,Trading Profit,1025104.91,39666010.4
+2023-11-17,Trade Exit Brokerage,Brokerage,-40.0,39665970.4
+2023-11-17,Trade Exit Exchange Charges,Exchange Charges,-3014.62,39662955.78
+2023-11-17,Trade Exit Taxes (STT/GST/Stamp/SEBI),Tax,-12211.64,39650744.14
+2023-11-29,Trade Entry Brokerage,Brokerage,-40.0,39650704.14
+2023-11-29,Trade Entry Exchange Charges,Exchange Charges,-3013.46,39647690.69
+2023-11-29,Trade Entry Taxes (STT/GST/Stamp/SEBI),Tax,-12206.94,39635483.74
+2023-12-04,Trade Exit: Take Profit Hit,Trading Profit,3264251.11,42899734.85
+2023-12-04,Trade Exit Brokerage,Brokerage,-40.0,42899694.85
+2023-12-04,Trade Exit Exchange Charges,Exchange Charges,-3260.38,42896434.47
+2023-12-04,Trade Exit Taxes (STT/GST/Stamp/SEBI),Tax,-13206.59,42883227.88
+2023-12-05,Trade Entry Brokerage,Brokerage,-40.0,42883187.88
+2023-12-05,Trade Entry Exchange Charges,Exchange Charges,-3259.13,42879928.76
+2023-12-05,Trade Entry Taxes (STT/GST/Stamp/SEBI),Tax,-13201.51,42866727.25
+2023-12-07,Trade Exit: Momentum Loss Exit,Trading Profit,818292.96,43685020.21
+2023-12-07,Trade Exit Brokerage,Brokerage,-40.0,43684980.21
+2023-12-07,Trade Exit Exchange Charges,Exchange Charges,-3320.06,43681660.14
+2023-12-07,Trade Exit Taxes (STT/GST/Stamp/SEBI),Tax,-13448.21,43668211.94
+2023-12-14,Trade Entry Brokerage,Brokerage,-40.0,43668171.94
+2023-12-14,Trade Entry Exchange Charges,Exchange Charges,-3318.78,43664853.15
+2023-12-14,Trade Entry Taxes (STT/GST/Stamp/SEBI),Tax,-13443.04,43651410.12
+2023-12-15,Trade Exit: Take Profit Hit,Trading Profit,2398761.95,46050172.06
+2023-12-15,Trade Exit Brokerage,Brokerage,-40.0,46050132.06
+2023-12-15,Trade Exit Exchange Charges,Exchange Charges,-3499.81,46046632.25
+2023-12-15,Trade Exit Taxes (STT/GST/Stamp/SEBI),Tax,-14175.92,46032456.33
+2023-12-21,Trade Entry Brokerage,Brokerage,-40.0,46032416.33
+2023-12-21,Trade Entry Exchange Charges,Exchange Charges,-3498.47,46028917.87
+2023-12-21,Trade Entry Taxes (STT/GST/Stamp/SEBI),Tax,-14170.47,46014747.4
+2023-12-28,Trade Exit: Take Profit Hit,Trading Profit,2510683.6,48525431.0
+2023-12-28,Trade Exit Brokerage,Brokerage,-40.0,48525391.0
+2023-12-28,Trade Exit Exchange Charges,Exchange Charges,-3687.93,48521703.06
+2023-12-28,Trade Exit Taxes (STT/GST/Stamp/SEBI),Tax,-14937.5,48506765.56
+2024-01-04,Trade Entry Brokerage,Brokerage,-40.0,48506725.56
+2024-01-04,Trade Entry Exchange Charges,Exchange Charges,-3686.51,48503039.04
+2024-01-04,Trade Entry Taxes (STT/GST/Stamp/SEBI),Tax,-14931.76,48488107.28
+2024-01-15,Trade Exit: Take Profit Hit,Trading Profit,2695637.04,51183744.33
+2024-01-15,Trade Exit Brokerage,Brokerage,-40.0,51183704.33
+2024-01-15,Trade Exit Exchange Charges,Exchange Charges,-3889.96,51179814.36
+2024-01-15,Trade Exit Taxes (STT/GST/Stamp/SEBI),Tax,-15755.41,51164058.95
+2024-01-19,Trade Entry Brokerage,Brokerage,-40.0,51164018.95
+2024-01-19,Trade Entry Exchange Charges,Exchange Charges,-3888.47,51160130.48
+2024-01-19,Trade Entry Taxes (STT/GST/Stamp/SEBI),Tax,-15749.36,51144381.12
+2024-01-25,Trade Exit: Momentum Loss Exit,Momentum Loss Exit,-722248.05,50422133.07
+2024-01-25,Trade Exit Brokerage,Brokerage,-40.0,50422093.07
+2024-01-25,Trade Exit Exchange Charges,Exchange Charges,-3832.08,50418260.99
+2024-01-25,Trade Exit Taxes (STT/GST/Stamp/SEBI),Tax,-15521.08,50402739.91
+2024-01-29,Trade Entry Brokerage,Brokerage,-40.0,50402699.91
+2024-01-29,Trade Entry Exchange Charges,Exchange Charges,-3830.61,50398869.3
+2024-01-29,Trade Entry Taxes (STT/GST/Stamp/SEBI),Tax,-15515.12,50383354.18
+2024-01-30,Trade Exit: Momentum Loss Exit,Trading Profit,606303.06,50989657.24
+2024-01-30,Trade Exit Brokerage,Brokerage,-40.0,50989617.24
+2024-01-30,Trade Exit Exchange Charges,Exchange Charges,-3875.21,50985742.02
+2024-01-30,Trade Exit Taxes (STT/GST/Stamp/SEBI),Tax,-15695.7,50970046.33
+2024-01-31,Trade Entry Brokerage,Brokerage,-40.0,50970006.33
+2024-01-31,Trade Entry Exchange Charges,Exchange Charges,-3873.72,50966132.6
+2024-01-31,Trade Entry Taxes (STT/GST/Stamp/SEBI),Tax,-15689.66,50950442.94
+2024-02-01,Trade Exit: Momentum Loss Exit,Trading Profit,722627.97,51673070.91
+2024-02-01,Trade Exit Brokerage,Brokerage,-40.0,51673030.91
+2024-02-01,Trade Exit Exchange Charges,Exchange Charges,-3927.15,51669103.76
+2024-02-01,Trade Exit Taxes (STT/GST/Stamp/SEBI),Tax,-15905.97,51653197.79
+2024-02-02,Trade Entry Brokerage,Brokerage,-40.0,51653157.79
+2024-02-02,Trade Entry Exchange Charges,Exchange Charges,-3925.64,51649232.14
+2024-02-02,Trade Entry Taxes (STT/GST/Stamp/SEBI),Tax,-15899.86,51633332.29
+2024-02-05,Trade Exit: Momentum Loss Exit,Trading Profit,121018.46,51754350.74
+2024-02-05,Trade Exit Brokerage,Brokerage,-40.0,51754310.74
+2024-02-05,Trade Exit Exchange Charges,Exchange Charges,-3933.33,51750377.41
+2024-02-05,Trade Exit Taxes (STT/GST/Stamp/SEBI),Tax,-15930.98,51734446.43
+2024-02-06,Trade Entry Brokerage,Brokerage,-40.0,51734406.43
+2024-02-06,Trade Entry Exchange Charges,Exchange Charges,-3931.82,51730474.62
+2024-02-06,Trade Entry Taxes (STT/GST/Stamp/SEBI),Tax,-15924.85,51714549.76
+2024-02-07,Trade Exit: Momentum Loss Exit,Trading Profit,606119.4,52320669.16
+2024-02-07,Trade Exit Brokerage,Brokerage,-40.0,52320629.16
+2024-02-07,Trade Exit Exchange Charges,Exchange Charges,-3976.37,52316652.79
+2024-02-07,Trade Exit Taxes (STT/GST/Stamp/SEBI),Tax,-16105.22,52300547.56
+2024-02-13,Trade Entry Brokerage,Brokerage,-40.0,52300507.56
+2024-02-13,Trade Entry Exchange Charges,Exchange Charges,-3974.84,52296532.72
+2024-02-13,Trade Entry Taxes (STT/GST/Stamp/SEBI),Tax,-16099.03,52280433.69
+2024-02-20,Trade Exit: Take Profit Hit,Trading Profit,2953530.82,55233964.5
+2024-02-20,Trade Exit Brokerage,Brokerage,-40.0,55233924.5
+2024-02-20,Trade Exit Exchange Charges,Exchange Charges,-4197.78,55229726.72
+2024-02-20,Trade Exit Taxes (STT/GST/Stamp/SEBI),Tax,-17001.59,55212725.14
+2024-02-22,Trade Entry Brokerage,Brokerage,-40.0,55212685.14
+2024-02-22,Trade Entry Exchange Charges,Exchange Charges,-4196.17,55208488.97
+2024-02-22,Trade Entry Taxes (STT/GST/Stamp/SEBI),Tax,-16995.05,55191493.92
+2024-02-23,Trade Exit: Momentum Loss Exit,Trading Profit,789747.58,55981241.5
+2024-02-23,Trade Exit Brokerage,Brokerage,-40.0,55981201.5
+2024-02-23,Trade Exit Exchange Charges,Exchange Charges,-4254.57,55976946.92
+2024-02-23,Trade Exit Taxes (STT/GST/Stamp/SEBI),Tax,-17231.51,55959715.42
+2024-03-01,Trade Entry Brokerage,Brokerage,-40.0,55959675.42
+2024-03-01,Trade Entry Exchange Charges,Exchange Charges,-4252.94,55955422.48
+2024-03-01,Trade Entry Taxes (STT/GST/Stamp/SEBI),Tax,-17224.89,55938197.59
+2024-03-05,Trade Exit: Momentum Loss Exit,Trading Profit,1813691.31,57751888.9
+2024-03-05,Trade Exit Brokerage,Brokerage,-40.0,57751848.9
+2024-03-05,Trade Exit Exchange Charges,Exchange Charges,-4389.14,57747459.76
+2024-03-05,Trade Exit Taxes (STT/GST/Stamp/SEBI),Tax,-17776.3,57729683.46
+2024-03-06,Trade Entry Brokerage,Brokerage,-40.0,57729643.46
+2024-03-06,Trade Entry Exchange Charges,Exchange Charges,-4387.46,57725256.0
+2024-03-06,Trade Entry Taxes (STT/GST/Stamp/SEBI),Tax,-17769.47,57707486.53
+2024-03-26,Trade Exit: Momentum Loss Exit,Momentum Loss Exit,-1903844.95,55803641.58
+2024-03-26,Trade Exit Brokerage,Brokerage,-40.0,55803601.58
+2024-03-26,Trade Exit Exchange Charges,Exchange Charges,-4241.08,55799360.5
+2024-03-26,Trade Exit Taxes (STT/GST/Stamp/SEBI),Tax,-17176.86,55782183.64
+2024-03-27,Trade Entry Brokerage,Brokerage,-40.0,55782143.64
+2024-03-27,Trade Entry Exchange Charges,Exchange Charges,-4239.45,55777904.19
+2024-03-27,Trade Entry Taxes (STT/GST/Stamp/SEBI),Tax,-17170.26,55760733.93
+2024-04-02,Trade Exit: Momentum Loss Exit,Trading Profit,2218817.54,57979551.48
+2024-04-02,Trade Exit Brokerage,Brokerage,-40.0,57979511.48
+2024-04-02,Trade Exit Exchange Charges,Exchange Charges,-4406.45,57975105.03
+2024-04-02,Trade Exit Taxes (STT/GST/Stamp/SEBI),Tax,-17846.35,57957258.68
+2024-04-08,Trade Entry Brokerage,Brokerage,-40.0,57957218.68
+2024-04-08,Trade Entry Exchange Charges,Exchange Charges,-4404.75,57952813.93
+2024-04-08,Trade Entry Taxes (STT/GST/Stamp/SEBI),Tax,-17839.49,57934974.44
+2024-04-09,Trade Exit: Momentum Loss Exit,Trading Profit,678999.43,58613973.87
+2024-04-09,Trade Exit Brokerage,Brokerage,-40.0,58613933.87
+2024-04-09,Trade Exit Exchange Charges,Exchange Charges,-4454.66,58609479.21
+2024-04-09,Trade Exit Taxes (STT/GST/Stamp/SEBI),Tax,-18041.55,58591437.67
+2024-04-19,Trade Entry Brokerage,Brokerage,-40.0,58591397.67
+2024-04-19,Trade Entry Exchange Charges,Exchange Charges,-4452.95,58586944.72
+2024-04-19,Trade Entry Taxes (STT/GST/Stamp/SEBI),Tax,-18034.61,58568910.1
+2024-04-25,Trade Exit: Take Profit Hit,Trading Profit,3017789.57,61586699.68
+2024-04-25,Trade Exit Brokerage,Brokerage,-40.0,61586659.68
+2024-04-25,Trade Exit Exchange Charges,Exchange Charges,-4680.59,61581979.09
+2024-04-25,Trade Exit Taxes (STT/GST/Stamp/SEBI),Tax,-18956.2,61563022.89
+2024-04-29,Trade Entry Brokerage,Brokerage,-40.0,61562982.89
+2024-04-29,Trade Entry Exchange Charges,Exchange Charges,-4678.79,61558304.1
+2024-04-29,Trade Entry Taxes (STT/GST/Stamp/SEBI),Tax,-18948.91,61539355.19
+2024-04-30,Trade Exit: Momentum Loss Exit,Trading Profit,1252400.81,62791756.0
+2024-04-30,Trade Exit Brokerage,Brokerage,-40.0,62791716.0
+2024-04-30,Trade Exit Exchange Charges,Exchange Charges,-4772.17,62786943.82
+2024-04-30,Trade Exit Taxes (STT/GST/Stamp/SEBI),Tax,-19326.97,62767616.86
+2024-05-16,Trade Entry Brokerage,Brokerage,-40.0,62767576.86
+2024-05-16,Trade Entry Exchange Charges,Exchange Charges,-4770.34,62762806.52
+2024-05-16,Trade Entry Taxes (STT/GST/Stamp/SEBI),Tax,-19319.54,62743486.98
+2024-05-23,Trade Exit: Take Profit Hit,Trading Profit,4225049.47,66968536.45
+2024-05-23,Trade Exit Brokerage,Brokerage,-40.0,66968496.45
+2024-05-23,Trade Exit Exchange Charges,Exchange Charges,-5089.61,66963406.84
+2024-05-23,Trade Exit Taxes (STT/GST/Stamp/SEBI),Tax,-20612.08,66942794.76
+2024-06-03,Trade Entry Brokerage,Brokerage,-40.0,66942754.76
+2024-06-03,Trade Entry Exchange Charges,Exchange Charges,-5087.65,66937667.11
+2024-06-03,Trade Entry Taxes (STT/GST/Stamp/SEBI),Tax,-20604.16,66917062.95
+2024-06-07,Trade Exit: Take Profit Hit,Trading Profit,4584426.42,71501489.36
+2024-06-07,Trade Exit Brokerage,Brokerage,-40.0,71501449.36
+2024-06-07,Trade Exit Exchange Charges,Exchange Charges,-5434.11,71496015.25
+2024-06-07,Trade Exit Taxes (STT/GST/Stamp/SEBI),Tax,-22006.78,71474008.47
+2024-06-25,Trade Entry Brokerage,Brokerage,-40.0,71473968.47
+2024-06-25,Trade Entry Exchange Charges,Exchange Charges,-5432.02,71468536.45
+2024-06-25,Trade Entry Taxes (STT/GST/Stamp/SEBI),Tax,-21998.32,71446538.12
+2024-06-28,Trade Exit: Momentum Loss Exit,Trading Profit,3144386.52,74590924.64
+2024-06-28,Trade Exit Brokerage,Brokerage,-40.0,74590884.64
+2024-06-28,Trade Exit Exchange Charges,Exchange Charges,-5668.91,74585215.73
+2024-06-28,Trade Exit Taxes (STT/GST/Stamp/SEBI),Tax,-22957.34,74562258.4
+2024-07-01,Trade Entry Brokerage,Brokerage,-40.0,74562218.4
+2024-07-01,Trade Entry Exchange Charges,Exchange Charges,-5666.73,74556551.67
+2024-07-01,Trade Entry Taxes (STT/GST/Stamp/SEBI),Tax,-22948.52,74533603.15
+2024-07-02,Trade Exit: Momentum Loss Exit,Trading Profit,770552.13,75304155.28
+2024-07-02,Trade Exit Brokerage,Brokerage,-40.0,75304115.28
+2024-07-02,Trade Exit Exchange Charges,Exchange Charges,-5723.12,75298392.17
+2024-07-02,Trade Exit Taxes (STT/GST/Stamp/SEBI),Tax,-23176.78,75275215.39
+2024-07-03,Trade Entry Brokerage,Brokerage,-40.0,75275175.39
+2024-07-03,Trade Entry Exchange Charges,Exchange Charges,-5720.92,75269454.47
+2024-07-03,Trade Entry Taxes (STT/GST/Stamp/SEBI),Tax,-23167.88,75246286.59
+2024-07-05,Trade Exit: Momentum Loss Exit,Trading Profit,1051711.14,76297997.73
+2024-07-05,Trade Exit Brokerage,Brokerage,-40.0,76297957.73
+2024-07-05,Trade Exit Exchange Charges,Exchange Charges,-5798.65,76292159.08
+2024-07-05,Trade Exit Taxes (STT/GST/Stamp/SEBI),Tax,-23482.57,76268676.51
+2024-07-12,Trade Entry Brokerage,Brokerage,-40.0,76268636.51
+2024-07-12,Trade Entry Exchange Charges,Exchange Charges,-5796.42,76262840.09
+2024-07-12,Trade Entry Taxes (STT/GST/Stamp/SEBI),Tax,-23473.55,76239366.55
+2024-07-22,Trade Exit: Momentum Loss Exit,Trading Profit,1142336.26,77381702.81
+2024-07-22,Trade Exit Brokerage,Brokerage,-40.0,77381662.81
+2024-07-22,Trade Exit Exchange Charges,Exchange Charges,-5881.01,77375781.8
+2024-07-22,Trade Exit Taxes (STT/GST/Stamp/SEBI),Tax,-23816.0,77351965.8
+2024-07-26,Trade Entry Brokerage,Brokerage,-40.0,77351925.8
+2024-07-26,Trade Entry Exchange Charges,Exchange Charges,-5878.75,77346047.05
+2024-07-26,Trade Entry Taxes (STT/GST/Stamp/SEBI),Tax,-23806.85,77322240.2
+2024-08-02,Trade Exit: Momentum Loss Exit,Trading Profit,1800302.12,79122542.31
+2024-08-02,Trade Exit Brokerage,Brokerage,-40.0,79122502.31
+2024-08-02,Trade Exit Exchange Charges,Exchange Charges,-6013.31,79116489.0
+2024-08-02,Trade Exit Taxes (STT/GST/Stamp/SEBI),Tax,-24351.62,79092137.38
+2024-08-07,Trade Entry Brokerage,Brokerage,-40.0,79092097.38
+2024-08-07,Trade Entry Exchange Charges,Exchange Charges,-6011.0,79086086.37
+2024-08-07,Trade Entry Taxes (STT/GST/Stamp/SEBI),Tax,-24342.27,79061744.11
+2024-08-08,Trade Exit: Momentum Loss Exit,Trading Profit,576905.82,79638649.93
+2024-08-08,Trade Exit Brokerage,Brokerage,-40.0,79638609.93
+2024-08-08,Trade Exit Exchange Charges,Exchange Charges,-6052.54,79632557.39
+2024-08-08,Trade Exit Taxes (STT/GST/Stamp/SEBI),Tax,-24510.42,79608046.97
+2024-08-09,Trade Entry Brokerage,Brokerage,-40.0,79608006.97
+2024-08-09,Trade Entry Exchange Charges,Exchange Charges,-6050.21,79601956.76
+2024-08-09,Trade Entry Taxes (STT/GST/Stamp/SEBI),Tax,-24501.0,79577455.76
+2024-08-12,Trade Exit: Momentum Loss Exit,Trading Profit,1537590.24,81115046.0
+2024-08-12,Trade Exit Brokerage,Brokerage,-40.0,81115006.0
+2024-08-12,Trade Exit Exchange Charges,Exchange Charges,-6164.74,81108841.26
+2024-08-12,Trade Exit Taxes (STT/GST/Stamp/SEBI),Tax,-24964.68,81083876.58
+2024-08-16,Trade Entry Brokerage,Brokerage,-40.0,81083836.58
+2024-08-16,Trade Entry Exchange Charges,Exchange Charges,-6162.37,81077674.2
+2024-08-16,Trade Entry Taxes (STT/GST/Stamp/SEBI),Tax,-24955.09,81052719.12
+2024-08-19,Trade Exit: Momentum Loss Exit,Trading Profit,2702093.83,83754812.94
+2024-08-19,Trade Exit Brokerage,Brokerage,-40.0,83754772.94
+2024-08-19,Trade Exit Exchange Charges,Exchange Charges,-6365.37,83748407.58
+2024-08-19,Trade Exit Taxes (STT/GST/Stamp/SEBI),Tax,-25776.88,83722630.7
+2024-08-26,Trade Entry Brokerage,Brokerage,-40.0,83722590.7
+2024-08-26,Trade Entry Exchange Charges,Exchange Charges,-6362.92,83716227.78
+2024-08-26,Trade Entry Taxes (STT/GST/Stamp/SEBI),Tax,-25766.98,83690460.8
+2024-09-03,Trade Exit: Momentum Loss Exit,Trading Profit,3052635.04,86743095.84
+2024-09-03,Trade Exit Brokerage,Brokerage,-40.0,86743055.84
+2024-09-03,Trade Exit Exchange Charges,Exchange Charges,-6592.48,86736463.36
+2024-09-03,Trade Exit Taxes (STT/GST/Stamp/SEBI),Tax,-26696.32,86709767.05
+2024-09-12,Trade Entry Brokerage,Brokerage,-40.0,86709727.05
+2024-09-12,Trade Entry Exchange Charges,Exchange Charges,-6589.94,86703137.11
+2024-09-12,Trade Entry Taxes (STT/GST/Stamp/SEBI),Tax,-26686.06,86676451.05
+2024-09-13,Trade Exit: Momentum Loss Exit,Trading Profit,2905836.41,89582287.45
+2024-09-13,Trade Exit Brokerage,Brokerage,-40.0,89582247.45
+2024-09-13,Trade Exit Exchange Charges,Exchange Charges,-6808.25,89575439.2
+2024-09-13,Trade Exit Taxes (STT/GST/Stamp/SEBI),Tax,-27569.88,89547869.32
+2024-09-20,Trade Entry Brokerage,Brokerage,-40.0,89547829.32
+2024-09-20,Trade Entry Exchange Charges,Exchange Charges,-6805.64,89541023.68
+2024-09-20,Trade Entry Taxes (STT/GST/Stamp/SEBI),Tax,-27559.29,89513464.39
+2024-09-24,Trade Exit: Momentum Loss Exit,Trading Profit,3734255.8,93247720.19
+2024-09-24,Trade Exit Brokerage,Brokerage,-40.0,93247680.19
+2024-09-24,Trade Exit Exchange Charges,Exchange Charges,-7086.83,93240593.37
+2024-09-24,Trade Exit Taxes (STT/GST/Stamp/SEBI),Tax,-28697.66,93211895.71
+2024-09-26,Trade Entry Brokerage,Brokerage,-40.0,93211855.71
+2024-09-26,Trade Entry Exchange Charges,Exchange Charges,-7084.1,93204771.6
+2024-09-26,Trade Entry Taxes (STT/GST/Stamp/SEBI),Tax,-28686.64,93176084.97
+2024-09-27,Trade Exit: Momentum Loss Exit,Trading Profit,875056.14,94051141.11
+2024-09-27,Trade Exit Brokerage,Brokerage,-40.0,94051101.11
+2024-09-27,Trade Exit Exchange Charges,Exchange Charges,-7147.89,94043953.22
+2024-09-27,Trade Exit Taxes (STT/GST/Stamp/SEBI),Tax,-28944.86,94015008.36
+2024-10-08,Trade Entry Brokerage,Brokerage,-40.0,94014968.36
+2024-10-08,Trade Entry Exchange Charges,Exchange Charges,-7145.14,94007823.22
+2024-10-08,Trade Entry Taxes (STT/GST/Stamp/SEBI),Tax,-28933.74,93978889.49
+2024-10-09,Trade Exit: Momentum Loss Exit,Trading Profit,964486.9,94943376.38
+2024-10-09,Trade Exit Brokerage,Brokerage,-40.0,94943336.38
+2024-10-09,Trade Exit Exchange Charges,Exchange Charges,-7215.7,94936120.69
+2024-10-09,Trade Exit Taxes (STT/GST/Stamp/SEBI),Tax,-29219.38,94906901.31
+2024-10-14,Trade Entry Brokerage,Brokerage,-40.0,94906861.31
+2024-10-14,Trade Entry Exchange Charges,Exchange Charges,-7212.92,94899648.38
+2024-10-14,Trade Entry Taxes (STT/GST/Stamp/SEBI),Tax,-29208.16,94870440.23
+2024-10-15,Trade Exit: Momentum Loss Exit,Trading Profit,1020391.49,95890831.72
+2024-10-15,Trade Exit Brokerage,Brokerage,-40.0,95890791.72
+2024-10-15,Trade Exit Exchange Charges,Exchange Charges,-7287.7,95883504.02
+2024-10-15,Trade Exit Taxes (STT/GST/Stamp/SEBI),Tax,-29510.89,95853993.13
+2024-10-28,Trade Entry Brokerage,Brokerage,-40.0,95853953.13
+2024-10-28,Trade Entry Exchange Charges,Exchange Charges,-7284.9,95846668.22
+2024-10-28,Trade Entry Taxes (STT/GST/Stamp/SEBI),Tax,-29499.56,95817168.67
+2024-10-30,Trade Exit: Momentum Loss Exit,Trading Profit,1297161.18,97114329.85
+2024-10-30,Trade Exit Brokerage,Brokerage,-40.0,97114289.85
+2024-10-30,Trade Exit Exchange Charges,Exchange Charges,-7380.69,97106909.16
+2024-10-30,Trade Exit Taxes (STT/GST/Stamp/SEBI),Tax,-29887.34,97077021.82
+2024-11-05,Trade Entry Brokerage,Brokerage,-40.0,97076981.82
+2024-11-05,Trade Entry Exchange Charges,Exchange Charges,-7377.85,97069603.97
+2024-11-05,Trade Entry Taxes (STT/GST/Stamp/SEBI),Tax,-29875.86,97039728.11
+2024-11-08,Trade Exit: Momentum Loss Exit,Trading Profit,1711309.25,98751037.37
+2024-11-08,Trade Exit Brokerage,Brokerage,-40.0,98750997.37
+2024-11-08,Trade Exit Exchange Charges,Exchange Charges,-7505.08,98743492.29
+2024-11-08,Trade Exit Taxes (STT/GST/Stamp/SEBI),Tax,-30390.92,98713101.37
+2024-11-22,Trade Entry Brokerage,Brokerage,-40.0,98713061.37
+2024-11-22,Trade Entry Exchange Charges,Exchange Charges,-7502.2,98705559.17
+2024-11-22,Trade Entry Taxes (STT/GST/Stamp/SEBI),Tax,-30379.25,98675179.92
+2024-11-25,Trade Exit: Take Profit Hit,Trading Profit,7618898.47,106294078.39
+2024-11-25,Trade Exit Brokerage,Brokerage,-40.0,106294038.39
+2024-11-25,Trade Exit Exchange Charges,Exchange Charges,-8078.35,106285960.04
+2024-11-25,Trade Exit Taxes (STT/GST/Stamp/SEBI),Tax,-32711.76,106253248.28
+2024-11-29,Trade Entry Brokerage,Brokerage,-40.0,106253208.28
+2024-11-29,Trade Entry Exchange Charges,Exchange Charges,-8075.25,106245133.03
+2024-11-29,Trade Entry Taxes (STT/GST/Stamp/SEBI),Tax,-32699.2,106212433.83
+2024-12-05,Trade Exit: Take Profit Hit,Trading Profit,7410134.77,113622568.61
+2024-12-05,Trade Exit Brokerage,Brokerage,-40.0,113622528.61
+2024-12-05,Trade Exit Exchange Charges,Exchange Charges,-8635.32,113613893.29
+2024-12-05,Trade Exit Taxes (STT/GST/Stamp/SEBI),Tax,-34966.59,113578926.7
+2024-12-13,Trade Entry Brokerage,Brokerage,-40.0,113578886.7
+2024-12-13,Trade Entry Exchange Charges,Exchange Charges,-8632.0,113570254.7
+2024-12-13,Trade Entry Taxes (STT/GST/Stamp/SEBI),Tax,-34953.16,113535301.54
+2024-12-16,Trade Exit: Momentum Loss Exit,Trading Profit,1270025.35,114805326.89
+2024-12-16,Trade Exit Brokerage,Brokerage,-40.0,114805286.89
+2024-12-16,Trade Exit Exchange Charges,Exchange Charges,-8725.2,114796561.68
+2024-12-16,Trade Exit Taxes (STT/GST/Stamp/SEBI),Tax,-35330.5,114761231.18
+2024-12-23,Trade Entry Brokerage,Brokerage,-40.0,114761191.18
+2024-12-23,Trade Entry Exchange Charges,Exchange Charges,-8721.85,114752469.33
+2024-12-23,Trade Entry Taxes (STT/GST/Stamp/SEBI),Tax,-35316.94,114717152.39
+2024-12-24,Trade Exit: Momentum Loss Exit,Trading Profit,1266643.72,115983796.11
+2024-12-24,Trade Exit Brokerage,Brokerage,-40.0,115983756.11
+2024-12-24,Trade Exit Exchange Charges,Exchange Charges,-8814.77,115974941.34
+2024-12-24,Trade Exit Taxes (STT/GST/Stamp/SEBI),Tax,-35693.09,115939248.25
